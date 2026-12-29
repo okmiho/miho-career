@@ -1409,8 +1409,12 @@ a{color:inherit;}
     pNext.setAttribute('data-go', order[ni]);
     pPrev.querySelector('.t').textContent = names[order[pi]];
     pNext.querySelector('.t').textContent = names[order[ni]];
-    try { sessionStorage.setItem(KEY, id); } catch (e) {}
-    try { history.replaceState(null, '', '#' + id); } catch (e) { try { location.hash = id; } catch (e2) {} }
+    try { sessionStorage.removeItem(KEY); } catch (e) {}
+    if (opts.scroll) {
+      try { history.replaceState(null, '', '#' + id); } catch (e) {}
+    } else if (id === 'overview' && location.hash) {
+      try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+    }
     if (activeTab) centerTab(activeTab);
     if (opts.focus && activeTab) { try { activeTab.focus({ preventScroll: true }); } catch (e) {} }
     if (opts.scroll) scrollToPanel();
@@ -1450,10 +1454,15 @@ a{color:inherit;}
     });
   }
 
-  var fromHash = clean(location.hash);
-  var saved = null;
-  try { saved = sessionStorage.getItem(KEY); } catch (e) {}
-  show(fromHash || clean(saved) || 'overview', { scroll: false });
+  try { sessionStorage.removeItem(KEY); } catch (e) {}
+  show('overview', { scroll: false });
+
+  window.addEventListener('pageshow', function (ev) {
+    if (ev.persisted) {
+      show('overview', { scroll: false });
+      try { window.scrollTo(0, 0); } catch (e) {}
+    }
+  });
 
   window.addEventListener('hashchange', function () {
     var h = clean(location.hash);
