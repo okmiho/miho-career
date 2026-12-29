@@ -87,6 +87,16 @@ html[data-lang="en"] [data-l="ko"]{display:none !important;}
   font-weight:700;
   color:var(--ink);
 }
+@media (min-width:720px){
+  .top{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+    align-items:center;
+    column-gap:20px;
+  }
+  .top .tr{text-align:center;}
+  .top .lang{justify-self:end;}
+}
 .top .sep{color:var(--soft);font-weight:400;padding:0 .2em;}
 .top .tr{color:var(--soft);font-weight:600;letter-spacing:.09em;}
 .lang{
@@ -229,6 +239,9 @@ html[data-lang="en"] [data-l="ko"]{display:none !important;}
   scroll-snap-type:x proximity;
 }
 .tabs::-webkit-scrollbar{display:none;}
+@media (min-width:760px){
+  .tabs{justify-content:space-between;}
+}
 .tab{
   flex:0 0 auto;
   display:inline-flex;
@@ -1043,10 +1056,17 @@ a{color:inherit;}
           </div>
           <div class="plates two wide-plates">
             <figure class="plate">
-              <div class="frame"><img src="minerva.jpg" width="1200" height="675" alt="미네르바 대학 학생들과 함께하는 글로벌 아트업 데이 — 아트업서울 성동, 2018년 10월 19일" loading="lazy"></div>
+              <div class="frame"><img src="artup-festival-ddp.jpg" width="720" height="960" alt="White robot and space-suit figures made from discarded plastic at the ArtUp Festival, Dongdaemun Design Plaza (DDP), Seoul" loading="lazy"></div>
               <figcaption class="caption">
-                <span class="cap-t"><span data-l="ko">미네르바 대학과 함께하는 글로벌 아트업 데이</span><span data-l="en">Global Art Up Day with Minerva University</span></span>
-                <span class="loc"><span data-l="ko">아트업서울 성동 · 2018.10.19</span><span data-l="en">ArtUp Seoul Seongdong · 19 Oct 2018</span></span>
+                <span class="cap-t"><span data-l="ko">아트업페스티벌 DDP — 제4회 〈플라스틱 원더랜드〉</span><span data-l="en">ArtUp Festival at DDP — 4th edition, Plastic Wonderland</span></span>
+                <span class="loc"><span data-l="ko">서울 DDP · 2015.04</span><span data-l="en">DDP, Seoul · Apr 2015</span></span>
+              </figcaption>
+            </figure>
+            <figure class="plate">
+              <div class="frame"><img src="artup-workshop-seongdong.jpg" width="1400" height="933" alt="Participants kneeling around large paper maps during a participatory workshop at ArtUp Seoul Seongdong with British Council Korea" loading="lazy"></div>
+              <figcaption class="caption">
+                <span class="cap-t"><span data-l="ko">아트업서울 성동 × 주한영국문화원 — 댄 보이든 초청 워크숍</span><span data-l="en">ArtUp Seoul Seongdong × British Council Korea — workshop with Dan Boyden (Change Collective)</span></span>
+                <span class="loc"><span data-l="ko">서울 성동 · 2018.01</span><span data-l="en">Seongdong, Seoul · Jan 2018</span></span>
               </figcaption>
             </figure>
           </div>
@@ -1238,12 +1258,25 @@ a{color:inherit;}
       </div>
 
       <div class="sec">
-        <p class="label">COURSE DESIGN · 2027</p>
+        <p class="label">TEACHING &amp; RESEARCH TRACKS</p>
         <div class="rows">
-          <div class="row"><div class="yr">2027-1</div><div class="tx"><span data-l="ko"><strong>「동아시아 현대사회와 예술」</strong> <span class="dim">LA05620 · 교양선택 예술사 · 2학점</span> — 15주: 1부 읽기(1–7주) 한·중·일 책과 영화(요시다 쇼인, 마오쩌둥·루쉰, 《센과 치히로》·《안녕, 나의 소울메이트》·《기생충》) 완주와 중간 발표 → 2부 연결(8–11주) 다른 장르 동료와 팀을 꾸려 오늘의 사회·시장·아트프레너 나누기 → 3부 만들기(12–15주) 기말 팀 프로젝트 〈우리가 그리는 다음 동아시아〉. 핵심 축: 전통과 근대의 충돌 · 국가·전쟁·혁명과 예술 · 전후 아방가르드 · ‘아시아 예술’이라는 이름표.</span><span data-l="en"><strong>Contemporary Society and Art in East Asia</strong> <span class="dim">LA05620 · 2 credits</span> — 15 weeks: Part 1 Read (weeks 1–7) Korean, Chinese and Japanese books and films (Yoshida Shōin, Mao Zedong and Lu Xun, 《Spirited Away》·《Soul Mate》·《Parasite》) read to the end, with the midterm presentation → Part 2 Connect (weeks 8–11) teams across disciplines on today’s society, market and artpreneurs → Part 3 Make (weeks 12–15) final team project ‘East Asia we imagine next’. Core axes: tradition vs. modernity · state, war, revolution and art · post-war avant-garde · the label ‘Asian art’.</span></div></div>
-          <div class="row"><div class="yr">2027-2</div><div class="tx"><span data-l="ko"><strong>「사회변동과 예술의 쟁점」</strong> <span class="dim">LA05320 · 교양선택 예술사 · 2학점</span> — 15주: 1부 읽기(1–7주) 『저항의 예술』 포스터로 여는 수업 · 미국 socially engaged art · 영국 participatory art · 전쟁·핵·난민 · 인권·젠더·소수자 · 불평등·노동(『난장이가 쏘아올린 작은 공』·《나, 다니엘 블레이크》) → 2부 연결(8–11주) 시장·돈·생계(아트프레너) · 번역 · AI와 창작 → 3부 만들기(12–15주) 기후와 환경 공공예술, 기말 팀 프로젝트 〈오늘의 쟁점에 답하는 팀 작업〉.</span><span data-l="en"><strong>Social Change and the Stakes of Art</strong> <span class="dim">LA05320 · 2 credits</span> — 15 weeks: Part 1 Read (weeks 1–7) opening with posters from 『저항의 예술』 (The Art of Resistance), US socially engaged art and UK participatory art, war·nuclear·refugees, human rights·gender·minorities, inequality and labour (『난장이가 쏘아올린 작은 공』 · I, Daniel Blake) → Part 2 Connect (weeks 8–11) market, money and making a living (artpreneurs) · translation · AI and creation → Part 3 Make (weeks 12–15) climate and public art, final team project ‘a team answer to today’s issue’.</span></div></div>
-          <div class="row"><div class="yr">수업</div><div class="tx"><span data-l="ko"><strong>매주 100분</strong> — 15분 물건 → 40분 토론 → 45분 만들기. 평가: 중간(개인 발표) 25% · 기말(팀 프로젝트) 30% · 출석·참여 25% · 과제 20%.</span><span data-l="en"><strong>100 minutes a week</strong> — 15 minutes on an object → 40 minutes of debate → 45 minutes of making. Assessment: midterm individual presentation 25% · final team project 30% · attendance &amp; participation 25% · assignments 20%.</span></div></div>
-          <div class="row"><div class="yr">교재</div><div class="tx"><span data-l="ko"><strong>주교재</strong> — 조 리폰 『저항의 예술』(씨네21북스, 2022) · 파블로 엘게라 『사회참여 예술이란 무엇인가』(열린책들, 2013). <strong>부교재·참고</strong> — 『Contemporary Art in Asia: A Critical Reader』(MIT Press, 2011) · 『Modern Asian Art』(John Clark, 1998), 넷플릭스·유튜브·OTT 영화, 공식 채널 공개 발행 영상(165편+).</span><span data-l="en"><strong>Required</strong> — 조 리폰, 『저항의 예술』 (2022) · Pablo Helguera, 『사회참여 예술이란 무엇인가』 (2013). <strong>Reference</strong> — Contemporary Art in Asia: A Critical Reader (MIT Press, 2011) · Modern Asian Art (John Clark, 1998), films on Netflix·YouTube·OTT, and the 165+ publicly released official-channel films.</span></div></div>
+          <div class="row"><div class="yr">Track 01</div><div class="tx"><span data-l="ko"><strong>동아시아 현대사회와 예술</strong> <span class="dim">East Asian Contemporary Society &amp; Art</span> — 한·중·일의 책과 영화, 미술을 가로지르며 ‘동아시아’라는 단위를 스스로 질문하는 강의·연구 트랙. 전통과 근대의 충돌, 국가·전쟁·혁명과 예술, 전후 아방가르드, ‘아시아 예술’이라는 이름표를 축으로 요시다 쇼인·마오쩌둥·루쉰의 글과 《센과 치히로》·《안녕, 나의 소울메이트》·《기생충》을 완주하고, 팀 프로젝트 〈우리가 그리는 다음 동아시아〉로 마무리합니다.</span><span data-l="en"><strong>East Asian Contemporary Society &amp; Art</strong> — a teaching and research track that reads across Korean, Chinese and Japanese books, films and art to question the very idea of ‘East Asia’. Its axes are tradition and modernity, the state, war, revolution and art, the post-war avant-garde, and the label ‘Asian art’. Students read Yoshida Shōin, Mao Zedong and Lu Xun alongside films such as 《Spirited Away》, 《Soul Mate》 and 《Parasite》, and close with the team project ‘East Asia we imagine next’.</span></div></div>
+          <div class="row"><div class="yr">Track 02</div><div class="tx"><span data-l="ko"><strong>세계의 참여예술·사회 쟁점과 아트프레너</strong> <span class="dim">Global Participatory Art, Social Issues &amp; Artpreneurship</span> — 사회참여예술(socially engaged art)의 계보를 오늘의 쟁점에 연결하는 강의·연구 트랙. 『저항의 예술』의 포스터로 수업을 열고 미국의 socially engaged art와 영국의 participatory art, 전쟁·핵·난민, 인권·젠더·소수자, 불평등·노동(『난장이가 쏘아올린 작은 공』, 《나, 다니엘 블레이크》)을 다룬 뒤, 시장·돈·생계(아트프레너), 번역, AI와 창작, 기후와 환경 공공미술로 넓혀 기말 팀 프로젝트 〈오늘의 쟁점에 답하는 팀 작업〉을 완성합니다.</span><span data-l="en"><strong>Global Participatory Art, Social Issues &amp; Artpreneurship</strong> — a teaching and research track that links the lineage of socially engaged art to the issues of today. It opens with posters from 『저항의 예술』 and moves through US socially engaged art and UK participatory art; war, nuclear power and refugees; human rights, gender and minorities; inequality and labour (『난장이가 쏘아올린 작은 공』, I, Daniel Blake); then widens to market, money and making a living (artpreneurs), translation, AI and creation, and climate and public art — closing with the team project ‘a team answer to today’s issue’.</span></div></div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <p class="label">WORKSHOP FORMAT</p>
+        <div class="rows">
+          <div class="row"><div class="yr">100 min</div><div class="tx"><span data-l="ko"><strong>매주 100분 워크숍</strong> — 15분 물건 → 40분 토론 → 45분 만들기. 수업은 강의가 아니라 함께 읽고, 쟁점을 나누고, 무언가를 만들어 내는 워크숍으로 진행합니다. 평가는 중간 개인 발표 · 기말 팀 프로젝트 · 참여 · 과제.</span><span data-l="en"><strong>A 100-minute weekly workshop</strong> — 15 minutes on an object → 40 minutes of debate → 45 minutes of making. Each session is a workshop in reading together, airing an issue and making something — not a lecture delivered from the front. Assessment: midterm individual presentation · final team project · participation · assignments.</span></div></div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <p class="label">READINGS &amp; FIELD ARCHIVE</p>
+        <div class="rows">
+          <div class="row"><div class="yr">참고 문헌</div><div class="tx"><span data-l="ko"><strong>참고 문헌</strong> — 조 리폰 『저항의 예술』(씨네21북스, 2022) · 파블로 엘게라 『사회참여 예술이란 무엇인가』(열린책들, 2013) · 『Contemporary Art in Asia: A Critical Reader』(MIT Press, 2011) · 『Modern Asian Art』(John Clark, 1998) — 그리고 동아시아의 책·영화·다큐멘터리.</span><span data-l="en"><strong>Readings</strong> — 『저항의 예술』 (2022) · Pablo Helguera, 『사회참여 예술이란 무엇인가』 (2013) · Contemporary Art in Asia: A Critical Reader (MIT Press, 2011) · Modern Asian Art (John Clark, 1998) — with East Asian books, films and documentaries.</span></div></div>
+          <div class="row"><div class="yr">아카이브</div><div class="tx"><span data-l="ko"><strong>현장 아카이브 · 165편+</strong> — 공식 채널을 통해 공개 발행된 4개 시리즈(헬로! 아티스트 작가 글 88편 · 브릴리언트 30 작가 영상 33편 · 온스테이지 라이브 영상 32편 · ART BEYOND LIFE 작가 영상 12편)를 강의의 1차 자료로 씁니다.</span><span data-l="en"><strong>Field archive · 165+</strong> — four series publicly released through official channels (88 artist essays in Hello! Artist, 33 artist films in Brilliant 30, 32 live sessions in Onstage, 12 artist films in ART BEYOND LIFE) serve as primary material in the classroom.</span></div></div>
         </div>
       </div>
 
