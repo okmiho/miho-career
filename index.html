@@ -1,0 +1,1406 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="description" content="Miho Heo — Socially Engaged Art 20년. ㈜위누(Weenu) 대표 · ㈜온앤드(OnAnd) 대표 · 아트업서울 운영. 커리어 도시에 2027.">
+<title>Miho Heo. — 커리어 웹페이지</title>
+<style>
+/* ————————————————————————————————————————————————————————————————
+   Look: this page could be (1) a gallery wall label, (2) a thread-bound
+   archive of index cards, or (3) a white folio dossier printed in London/NYC
+   — hairline rules, ink type, one vermilion registration dot (v9).
+   It is (3): loose white folio pages of one dossier; each tab is a page.
+   Ground: pure #FFFFFF paper; ink #0E0E0E; quiet gray #5A5A5A;
+   hairlines 1px #0E0E0E and .5px #DEDEDE; the only colour is the one
+   vermilion #D42C22 dot. Everything sits on one left edge with generous
+   air: giant name, full-width photograph, asymmetric index column, naked
+   typographic rows. Nothing is boxed.
+   v2: KR | EN switch (each text node carries data-l="ko" / "en"),
+   real archive photographs as quiet plates, verified external links.
+   ———————————————————————————————————————————————————————————————— */
+
+:root{
+  --ink:#0E0E0E;
+  --paper:#FFFFFF;
+  --quiet:#5A5A5A;
+  --soft:#6B6B6B;
+  --rule:#DEDEDE;
+  --red:#D42C22;
+  --pad:clamp(18px,4.6vw,72px);
+  --max:1180px;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{
+  background:var(--paper);
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
+}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Helvetica Neue',Arial,sans-serif;
+  font-size:15px;
+  line-height:1.55;
+  font-weight:400;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+::selection{background:var(--ink);color:#fff;}
+button{font-family:inherit;}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;}
+[hidden]{display:none !important;}
+
+/* ── v2: language switch ──────────────────────────────────── */
+html[data-lang="ko"] [data-l="en"],
+html[data-lang="en"] [data-l="ko"]{display:none !important;}
+[data-l="en"]{word-break:normal;}
+
+.sheet{
+  width:100%;
+  max-width:var(--max);
+  margin:0 auto;
+  padding:0 var(--pad);
+  padding-bottom:calc(30px + env(safe-area-inset-bottom));
+  padding-left:max(var(--pad), env(safe-area-inset-left));
+  padding-right:max(var(--pad), env(safe-area-inset-right));
+}
+
+/* ── Top line ─────────────────────────────────────────────── */
+.top{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:baseline;
+  column-gap:16px;
+  row-gap:3px;
+  padding-top:calc(15px + env(safe-area-inset-top));
+  font-size:11px;
+  line-height:1.35;
+  letter-spacing:.135em;
+  font-weight:700;
+  color:var(--ink);
+}
+.top .sep{color:var(--soft);font-weight:400;padding:0 .2em;}
+.top .tr{color:var(--soft);font-weight:600;letter-spacing:.09em;}
+.lang{
+  display:inline-flex;
+  align-items:center;
+  gap:1px;
+  margin:-15px -6px -15px 0;
+  font-size:11px;
+  letter-spacing:.135em;
+  font-weight:700;
+}
+.lang .lb{
+  appearance:none;
+  -webkit-appearance:none;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:36px;
+  min-height:44px;
+  margin:0;
+  padding:0 3px;
+  border:0;
+  background:none;
+  color:var(--soft);
+  font-family:inherit;
+  font-size:11px;
+  letter-spacing:.135em;
+  font-weight:700;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.lang .lb[aria-pressed="true"]{
+  color:var(--ink);
+  font-weight:800;
+  text-decoration:underline;
+  text-underline-offset:4px;
+  text-decoration-thickness:1px;
+}
+.lang .lb:active{opacity:.5;}
+.lang .bar{color:var(--rule);font-weight:400;}
+
+/* ── Hero ─────────────────────────────────────────────────── */
+.hero{padding:clamp(30px,6vw,64px) 0 clamp(16px,2.2vw,24px);}
+.name{
+  margin:0 0 clamp(20px,2.6vw,32px) -.025em;
+  font-size:clamp(62px,15.2vw,186px);
+  line-height:.9;
+  font-weight:900;
+  letter-spacing:-.045em;
+  color:var(--ink);
+}
+.name .dot{color:var(--red);}
+.role-row{
+  border-top:1px solid var(--ink);
+  padding-top:clamp(13px,1.7vw,21px);
+  display:grid;
+  gap:16px;
+}
+@media (min-width:860px){
+  .role-row{
+    grid-template-columns:minmax(0,1.36fr) minmax(0,1fr);
+    column-gap:clamp(26px,4vw,64px);
+    align-items:start;
+  }
+}
+.role-left{
+  margin:0;
+  font-size:clamp(17px,2.1vw,26px);
+  line-height:1.44;
+  font-weight:800;
+  letter-spacing:-.025em;
+  color:#111;
+}
+.role-right{
+  margin:0;
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr);
+  column-gap:14px;
+  row-gap:5px;
+  font-size:12.5px;
+  line-height:1.52;
+}
+@media (min-width:860px){
+  .role-right{padding-top:.3em;font-size:13.5px;column-gap:18px;}
+}
+.role-right dt{font-weight:800;color:var(--ink);white-space:nowrap;}
+.role-right dd{margin:0;color:var(--quiet);}
+
+/* ── Full-width gallery photograph ────────────────────────── */
+.photo{margin:0;}
+.frame{
+  position:relative;
+  overflow:hidden;
+  background:#141414;
+  aspect-ratio:4/3;
+}
+@media (min-width:760px){
+  .frame{aspect-ratio:2.35/1;}
+}
+.frame img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 46%;
+  filter:contrast(1.04) saturate(.88);
+}
+.caption{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:2px 16px;
+  margin-top:8px;
+  font-size:11px;
+  line-height:1.45;
+  color:var(--soft);
+  letter-spacing:.005em;
+}
+.caption .loc{white-space:nowrap;}
+.cap-t{min-width:0;}
+
+/* ── Section index (sticky) ───────────────────────────────── */
+.index{
+  position:sticky;
+  top:0;
+  z-index:40;
+  margin-top:clamp(8px,1.6vw,12px);
+  background:var(--paper);
+  border-top:1px solid var(--ink);
+  border-bottom:.5px solid var(--rule);
+}
+.tabs{
+  display:flex;
+  gap:clamp(18px,3.2vw,46px);
+  overflow-x:auto;
+  overflow-y:hidden;
+  min-width:0;
+  scrollbar-width:none;
+  -webkit-overflow-scrolling:touch;
+  scroll-snap-type:x proximity;
+}
+.tabs::-webkit-scrollbar{display:none;}
+.tab{
+  flex:0 0 auto;
+  display:inline-flex;
+  align-items:baseline;
+  gap:7px;
+  min-height:50px;
+  margin:0;
+  padding:16px 0 13px;
+  border:0;
+  background:none;
+  color:var(--soft);
+  cursor:pointer;
+  white-space:nowrap;
+  scroll-snap-align:start;
+  -webkit-tap-highlight-color:transparent;
+  transition:color .15s ease;
+}
+.tab .no{
+  font-size:10px;
+  line-height:1;
+  letter-spacing:.1em;
+  font-weight:600;
+  color:var(--soft);
+}
+.tab .nm{
+  font-size:13.5px;
+  line-height:1;
+  letter-spacing:-.01em;
+  font-weight:700;
+}
+.tab:hover{color:var(--ink);}
+.tab:active{opacity:.5;}
+.tab[aria-selected="true"]{color:var(--ink);}
+.tab[aria-selected="true"] .no{color:var(--ink);}
+.tab[aria-selected="true"] .nm{font-weight:800;}
+.tab[aria-selected="true"] .nm::after{
+  content:"";
+  display:inline-block;
+  width:5px;
+  height:5px;
+  margin-left:5px;
+  border-radius:50%;
+  background:var(--red);
+  vertical-align:baseline;
+  position:relative;
+  top:-1px;
+}
+
+/* ── Panels ───────────────────────────────────────────────── */
+.panels{padding-top:clamp(22px,3.2vw,42px);}
+.panel{outline:none;}
+.panel.is-active{display:block;animation:rise .3s cubic-bezier(.2,.7,.2,1) both;}
+@keyframes rise{
+  from{opacity:0;transform:translateY(10px);}
+  to{opacity:1;transform:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  .panel.is-active{animation:none;}
+}
+
+.label{
+  margin:0 0 14px;
+  font-size:11px;
+  line-height:1;
+  font-weight:800;
+  letter-spacing:.16em;
+  color:var(--ink);
+}
+.label .idx{color:var(--soft);font-weight:600;margin-right:.55em;letter-spacing:.1em;}
+.sec{
+  margin-top:clamp(26px,3.4vw,44px);
+  border-top:1px solid var(--ink);
+  padding-top:clamp(16px,2vw,22px);
+}
+.lead{
+  margin:0 0 clamp(18px,2.4vw,28px);
+  font-size:clamp(19px,2.2vw,26px);
+  font-weight:800;
+  letter-spacing:-.025em;
+  line-height:1.42;
+  color:var(--ink);
+}
+
+/* ── Overview: asymmetric index + numbers ─────────────────── */
+.split{display:grid;gap:clamp(22px,3vw,34px);}
+@media (min-width:820px){
+  .split{
+    grid-template-columns:minmax(0,31%) minmax(0,1fr);
+    column-gap:clamp(32px,4.5vw,64px);
+  }
+}
+.nums{margin:0;}
+.num{padding:0 0 13px;margin:0 0 13px;border-bottom:.5px solid var(--rule);}
+.num:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0;}
+.num dt{
+  font-size:clamp(30px,3.3vw,40px);
+  line-height:1.02;
+  font-weight:900;
+  letter-spacing:-.035em;
+  color:var(--ink);
+  white-space:nowrap;
+}
+.num dd{
+  margin:5px 0 0;
+  font-size:12.5px;
+  line-height:1.45;
+  color:var(--quiet);
+}
+
+/* ── Naked typographic rows ───────────────────────────────── */
+.rows{margin:0;}
+.rows .row{
+  display:grid;
+  grid-template-columns:58px minmax(0,1fr);
+  column-gap:13px;
+  padding:12px 0;
+  border-bottom:.5px solid var(--rule);
+  font-size:14px;
+  line-height:1.52;
+  color:#1A1A1A;
+}
+@media (min-width:820px){
+  .rows .row{
+    grid-template-columns:106px minmax(0,1fr);
+    column-gap:28px;
+    padding:14px 0;
+    font-size:15.5px;
+  }
+}
+.rows .row:last-child{border-bottom:0;padding-bottom:0;}
+.rows .yr{
+  font-size:11.5px;
+  line-height:1.95;
+  font-weight:700;
+  color:var(--soft);
+  letter-spacing:.01em;
+  white-space:nowrap;
+}
+@media (min-width:820px){
+  .rows .yr{font-size:12.5px;}
+}
+.rows .tx strong{font-weight:800;color:var(--ink);}
+.rows .tx .dim{color:var(--quiet);}
+
+/* ── Ventures: asymmetric 2-column split ──────────────────── */
+.venture{display:grid;gap:12px;padding:clamp(22px,3vw,36px) 0;}
+.venture:first-child{padding-top:0;}
+.venture + .venture{border-top:1px solid var(--ink);}
+@media (min-width:820px){
+  .venture{
+    grid-template-columns:minmax(0,31%) minmax(0,1fr);
+    column-gap:clamp(32px,4.5vw,64px);
+  }
+}
+.v-name{
+  margin:0;
+  font-size:clamp(26px,3vw,38px);
+  line-height:1.08;
+  font-weight:900;
+  letter-spacing:-.035em;
+  color:var(--ink);
+}
+.v-en{
+  margin:9px 0 0;
+  font-size:11px;
+  letter-spacing:.16em;
+  font-weight:700;
+  color:var(--soft);
+}
+.v-tag{
+  margin:12px 0 0;
+  font-size:13px;
+  line-height:1.5;
+  font-weight:700;
+  letter-spacing:-.01em;
+  color:var(--ink);
+}
+.v-desc{
+  margin:0 0 16px;
+  font-size:clamp(15px,1.55vw,17px);
+  line-height:1.64;
+  letter-spacing:-.01em;
+  color:#1A1A1A;
+}
+.v-desc strong{font-weight:800;color:var(--ink);}
+.facts{list-style:none;margin:0;padding:0;}
+.facts li{
+  position:relative;
+  padding:9px 0 9px 16px;
+  border-top:.5px solid var(--rule);
+  font-size:13.5px;
+  line-height:1.55;
+  color:#222;
+}
+.facts li:last-child{border-bottom:.5px solid var(--rule);}
+.facts li::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:1.12em;
+  width:7px;
+  height:.5px;
+  background:var(--ink);
+}
+.facts li b{font-weight:800;color:var(--ink);}
+.sublabel{
+  margin:24px 0 4px;
+  font-size:10.5px;
+  line-height:1;
+  font-weight:800;
+  letter-spacing:.16em;
+  color:var(--ink);
+}
+.work{list-style:none;margin:0;padding:0;}
+.work li{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto auto;
+  column-gap:8px;
+  padding:9px 0;
+  border-bottom:.5px solid var(--rule);
+  font-size:13.5px;
+  line-height:1.5;
+}
+.work .w{font-weight:700;color:var(--ink);}
+.work .w small{
+  display:block;
+  margin-top:2px;
+  font-size:12px;
+  font-weight:400;
+  line-height:1.45;
+  color:var(--quiet);
+}
+.work .n{
+  font-size:11.5px;
+  line-height:1.8;
+  color:var(--soft);
+  white-space:nowrap;
+}
+.work .go{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:44px;
+  min-height:44px;
+  margin:-12px -10px -12px -2px;
+  color:var(--ink);
+  font-size:13px;
+  line-height:1;
+  font-weight:800;
+  text-decoration:none;
+  -webkit-tap-highlight-color:transparent;
+}
+.work .go .ar,.more .ar,.ext .ar{color:var(--red);}
+.work .go:active{opacity:.5;}
+.v-photo{margin:20px 0 0;}
+.v-photo .frame{aspect-ratio:16/9;}
+
+/* ── v2: quiet photo plates ───────────────────────────────── */
+.plates{display:grid;gap:clamp(14px,2vw,22px);margin-top:clamp(20px,2.6vw,30px);min-width:0;}
+.plates .plates{margin-top:0;}
+@media (min-width:640px){
+  .plates.two,.plates.three{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media (min-width:860px){
+  .plates.three{grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+.plate{margin:0;min-width:0;}
+.plate .frame{aspect-ratio:4/3;background:#141414;}
+.plate.wide .frame{aspect-ratio:16/9;}
+.plates.wide-plates .plate .frame,.plates.three .plate .frame{aspect-ratio:16/9;}
+.plate .frame img{object-position:center 50%;}
+.plate .caption{margin-top:7px;}
+
+/* ── v2: external links ───────────────────────────────────── */
+a{color:inherit;}
+.ext{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  margin:-12px 0 -12px 8px;
+  padding:0 2px;
+  font-size:11px;
+  line-height:1;
+  font-weight:700;
+  letter-spacing:.08em;
+  color:var(--soft);
+  text-decoration:none;
+  white-space:nowrap;
+  vertical-align:middle;
+}
+.ext .ar{margin-left:4px;font-size:12px;font-weight:800;}
+.ext:hover{color:var(--ink);}
+.ext:active{opacity:.5;}
+.more{margin:12px 0 0;}
+.more a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:0 1px;
+  font-size:12px;
+  line-height:1.1;
+  font-weight:800;
+  letter-spacing:.01em;
+  color:var(--ink);
+  text-decoration:underline;
+  text-underline-offset:5px;
+  text-decoration-thickness:1px;
+  text-decoration-color:var(--ink);
+  -webkit-tap-highlight-color:transparent;
+}
+.more a + a{margin-left:20px;}
+.more .ar{margin-left:6px;font-size:12px;font-weight:800;}
+.more a:active{opacity:.5;}
+
+/* ── v2: motto band (Overview) ────────────────────────────── */
+.motto{
+  display:grid;
+  gap:clamp(16px,2.2vw,26px);
+  margin-top:clamp(28px,3.4vw,44px);
+  border-top:1px solid var(--ink);
+  padding-top:clamp(16px,2vw,22px);
+}
+@media (min-width:820px){
+  .motto{
+    grid-template-columns:minmax(0,280px) minmax(0,1fr);
+    column-gap:clamp(32px,4.5vw,64px);
+    align-items:end;
+  }
+}
+.motto-fig{margin:0;}
+.motto-fig .frame{aspect-ratio:1/1;background:#141414;}
+.motto-fig .frame img{object-position:50% 42%;filter:contrast(1.02) saturate(.92);}
+.motto-tx{min-width:0;padding-bottom:2px;}
+.motto-q{
+  margin:0;
+  font-size:clamp(26px,3.6vw,48px);
+  line-height:1.1;
+  font-weight:900;
+  letter-spacing:-.035em;
+  color:var(--ink);
+}
+.motto-d{margin:14px 0 0;max-width:46ch;font-size:14px;line-height:1.62;color:var(--quiet);}
+
+/* ── The three acts (v9 bottom bar) ───────────────────────── */
+.acts{
+  display:grid;
+  gap:0;
+  margin-top:clamp(28px,3.4vw,44px);
+  border-top:1px solid var(--ink);
+  padding-top:clamp(16px,2vw,22px);
+}
+.act{padding:13px 0;border-bottom:.5px solid var(--rule);}
+.act:first-child{padding-top:0;}
+.act:last-child{border-bottom:0;padding-bottom:0;}
+@media (min-width:820px){
+  .acts{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    column-gap:clamp(24px,3vw,44px);
+  }
+  .act{padding:0;border-bottom:0;}
+}
+.act .k{
+  margin:0 0 8px;
+  font-size:11px;
+  line-height:1;
+  font-weight:800;
+  letter-spacing:.12em;
+  color:var(--red);
+}
+.act .v{
+  margin:0 0 6px;
+  font-size:16px;
+  line-height:1.3;
+  font-weight:900;
+  letter-spacing:-.02em;
+  color:var(--ink);
+}
+.act .d{
+  margin:0;
+  font-size:13px;
+  line-height:1.6;
+  color:var(--quiet);
+}
+
+/* ── Network: people ──────────────────────────────────────── */
+.people{border-top:1px solid var(--ink);}
+.person{display:grid;gap:5px;padding:18px 0;border-bottom:.5px solid var(--rule);}
+@media (min-width:820px){
+  .person{
+    grid-template-columns:minmax(0,31%) minmax(0,1fr);
+    column-gap:clamp(32px,4.5vw,64px);
+    align-items:start;
+    padding:22px 0;
+  }
+}
+.p-name{
+  margin:0;
+  font-size:clamp(22px,2.3vw,28px);
+  line-height:1.15;
+  font-weight:900;
+  letter-spacing:-.03em;
+  color:var(--ink);
+}
+.p-name small{
+  display:block;
+  margin-top:6px;
+  font-size:10.5px;
+  font-weight:600;
+  letter-spacing:.12em;
+  color:var(--soft);
+}
+.p-role{
+  margin:0 0 5px;
+  font-size:14px;
+  line-height:1.5;
+  font-weight:700;
+  color:var(--ink);
+}
+.p-desc{
+  margin:0;
+  font-size:13.5px;
+  line-height:1.62;
+  color:var(--quiet);
+}
+.partners{
+  margin:0;
+  font-size:13px;
+  line-height:1.85;
+  color:var(--quiet);
+}
+.partners b{color:var(--ink);font-weight:700;}
+
+/* ── Teaching ─────────────────────────────────────────────── */
+.quote{
+  margin:0 0 clamp(22px,3vw,34px);
+  padding:0;
+  font-size:clamp(20px,2.4vw,30px);
+  line-height:1.46;
+  font-weight:800;
+  letter-spacing:-.025em;
+  color:var(--ink);
+}
+.quote cite{
+  display:block;
+  margin-top:12px;
+  font-style:normal;
+  font-size:11.5px;
+  line-height:1.5;
+  font-weight:600;
+  letter-spacing:.06em;
+  color:var(--soft);
+}
+.kv{margin:0;}
+.k-row{
+  display:grid;
+  gap:3px;
+  padding:12px 0;
+  border-bottom:.5px solid var(--rule);
+}
+.k-row:last-child{border-bottom:0;padding-bottom:0;}
+@media (min-width:820px){
+  .k-row{grid-template-columns:minmax(0,190px) minmax(0,1fr);column-gap:28px;}
+}
+.k-key{
+  font-size:12.5px;
+  line-height:1.7;
+  font-weight:800;
+  color:var(--ink);
+  letter-spacing:-.01em;
+}
+.k-val{
+  margin:0;
+  font-size:14px;
+  line-height:1.6;
+  color:#1A1A1A;
+}
+.k-val .dim{color:var(--quiet);}
+
+/* ── Pager ────────────────────────────────────────────────── */
+.pager{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  border-top:1px solid var(--ink);
+  margin-top:clamp(28px,3.4vw,44px);
+}
+.pg{
+  appearance:none;
+  -webkit-appearance:none;
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  margin:0;
+  padding:15px 0;
+  min-height:52px;
+  border:0;
+  background:none;
+  color:var(--ink);
+  text-align:left;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.pg.next{text-align:right;border-left:.5px solid var(--rule);padding-left:16px;}
+.pg.prev{padding-right:16px;}
+.pg .k{
+  font-size:10px;
+  line-height:1;
+  letter-spacing:.14em;
+  font-weight:700;
+  color:var(--soft);
+}
+.pg .t{
+  font-size:14px;
+  line-height:1.3;
+  font-weight:800;
+  letter-spacing:-.01em;
+}
+.pg:hover .t{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;}
+.pg:active{opacity:.5;}
+
+/* ── Footer: contact links + folio ────────────────────────── */
+.foot{
+  border-top:.5px solid var(--rule);
+  margin-top:0;
+  padding:14px 0 2px;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px 24px;
+}
+.contact{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;}
+.contact .label{margin:0;}
+.ln-btn{
+  appearance:none;
+  -webkit-appearance:none;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  min-height:44px;
+  margin:0;
+  padding:0 1px;
+  border:0;
+  border-bottom:1px solid var(--ink);
+  background:none;
+  color:var(--ink);
+  font-size:13px;
+  line-height:1;
+  font-weight:800;
+  letter-spacing:.01em;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  text-decoration:none;
+}
+.ln-btn .arr{color:var(--red);font-weight:800;}
+.ln-btn:active{opacity:.5;}
+.ln-note{
+  flex:1 0 100%;
+  margin:0;
+  font-size:12px;
+  line-height:1.5;
+  color:var(--quiet);
+}
+.folio{
+  display:flex;
+  gap:16px;
+  font-size:10.5px;
+  letter-spacing:.12em;
+  font-weight:600;
+  color:var(--soft);
+  white-space:nowrap;
+}
+.folio .fno{color:var(--ink);}
+
+@media (max-width:360px){
+  .top{font-size:10px;letter-spacing:.1em;}
+  .lang .lb{font-size:10px;letter-spacing:.1em;min-width:32px;}
+  .tab{gap:5px;}
+  .tab .nm{font-size:12.5px;}
+}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="top">
+    <div>MIHO HEO <span class="sep">·</span> KOREA / CHINA / US</div>
+    <div class="tr">CAREER DOSSIER · 2027</div>
+    <div class="lang" role="group" aria-label="Language / 언어">
+      <button type="button" class="lb" data-setlang="ko" aria-pressed="true">KR</button>
+      <span class="bar" aria-hidden="true">|</span>
+      <button type="button" class="lb" data-setlang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <section class="hero" aria-label="Introduction">
+    <h1 class="name">Miho Heo<span class="dot">.</span></h1>
+    <div class="role-row">
+      <p class="role-left">
+        <span data-l="ko">사회참여예술(Socially Engaged Art) 20년.<br>위누는 소셜 이슈×아트, 온앤드는 AI×예술 접근성.</span>
+        <span data-l="en">Twenty years of Socially Engaged Art.<br>Weenu is social issues × art; OnAnd is AI × access to art.</span>
+      </p>
+      <dl class="role-right">
+        <dt data-l="ko">현재</dt><dt data-l="en">Present</dt>
+        <dd data-l="ko">㈜위누 대표 · ㈜온앤드 대표 · 아트업서울 운영</dd>
+        <dd data-l="en">CEO, Weenu Inc. · CEO, OnAnd Inc. · operating ArtUp Seoul</dd>
+        <dt data-l="ko">기반</dt><dt data-l="en">Based</dt>
+        <dd data-l="ko">서울 · 성수 아트업서울</dd>
+        <dd data-l="en">Seoul · ArtUp Seoul, Seongsu</dd>
+        <dt data-l="ko">언어</dt><dt data-l="en">Languages</dt>
+        <dd data-l="ko">한국어 · English · 中文</dd>
+        <dd data-l="en">Korean · English · 中文</dd>
+      </dl>
+    </div>
+  </section>
+
+  <figure class="photo">
+    <div class="frame">
+      <img src="hero-global-impact.jpg" width="1200" height="800" alt="‘Global Impact’ roundtable with King Philippe of Belgium at HeyGround, Seoul, March 2019" fetchpriority="high">
+    </div>
+    <figcaption class="caption">
+      <span class="cap-t"><span data-l="ko">‘GLOBAL IMPACT’ 좌담회 — 벨기에 필리프 국왕 방한, 헤이그라운드</span><span data-l="en">‘Global Impact’ roundtable with King Philippe of Belgium — HeyGround</span></span>
+      <span class="loc"><span data-l="ko">서울 · 2019.03</span><span data-l="en">Seoul · March 2019</span></span>
+    </figcaption>
+  </figure>
+
+  <nav class="index" id="index" aria-label="Section index">
+    <div class="tabs" id="tabstrip" role="tablist" aria-label="Sections">
+      <button class="tab" type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" data-page="overview"><span class="no">00</span><span class="nm">Overview</span></button>
+      <button class="tab" type="button" role="tab" id="tab-ventures" aria-controls="panel-ventures" aria-selected="false" tabindex="-1" data-page="ventures"><span class="no">01</span><span class="nm">Ventures</span></button>
+      <button class="tab" type="button" role="tab" id="tab-timeline" aria-controls="panel-timeline" aria-selected="false" tabindex="-1" data-page="timeline"><span class="no">02</span><span class="nm">Timeline</span></button>
+      <button class="tab" type="button" role="tab" id="tab-research" aria-controls="panel-research" aria-selected="false" tabindex="-1" data-page="research"><span class="no">03</span><span class="nm">Research &amp; Talks</span></button>
+      <button class="tab" type="button" role="tab" id="tab-network" aria-controls="panel-network" aria-selected="false" tabindex="-1" data-page="network"><span class="no">04</span><span class="nm">Network</span></button>
+      <button class="tab" type="button" role="tab" id="tab-teaching" aria-controls="panel-teaching" aria-selected="false" tabindex="-1" data-page="teaching"><span class="no">05</span><span class="nm">Teaching</span></button>
+    </div>
+  </nav>
+
+  <main class="panels" id="panels">
+
+    <!-- ══════════ 00 OVERVIEW ══════════ -->
+    <article class="panel is-active" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview">
+      <div class="split">
+        <aside aria-label="Key numbers">
+          <p class="label">INDEX</p>
+          <dl class="nums">
+            <div class="num"><dt>24+</dt><dd data-l="ko">플랫폼·예술 기획 (2001–현재)</dd><dd data-l="en">platform &amp; art projects (2001–present)</dd></div>
+            <div class="num"><dt>2,200+</dt><dd data-l="ko">협업 아티스트 네트워크 (아트업페스티벌 참여 포함)</dd><dd data-l="en">artists collaborated with (incl. ArtUp Festival)</dd></div>
+            <div class="num"><dt>165+</dt><dd data-l="ko">대표 아카이브 영상·글 (주요 4개 프로젝트 합산)</dd><dd data-l="en">archived artist films &amp; essays (4 flagship series)</dd></div>
+            <div class="num"><dt>6 yrs</dt><dd data-l="ko">중국 4년 · 미국 2년 거주</dd><dd data-l="en">four years in China, two in the US</dd></div>
+          </dl>
+        </aside>
+        <div>
+          <p class="label">SELECTED TIMELINE</p>
+          <div class="rows">
+            <div class="row"><div class="yr">2001–03</div><div class="tx"><span data-l="ko"><strong>삼성전자 멤버십 · SK텔레콤 인턴십</strong> — 2001.01 호주 지사, 방학마다 여러 사업부 근무. 2003 인턴 동기 3명 프로젝트팀 → 2007 창업.</span><span data-l="en"><strong>Samsung Electronics Membership · SK Telecom internship</strong> — January 2001 at the Australia office, then several divisions in every university break. A project team with three fellow interns in 2003 → Weenu in 2007.</span></div></div>
+            <div class="row"><div class="yr">2003–05</div><div class="tx"><span data-l="ko"><strong>야후! 코리아</strong> — 첫 신입 인터내셔널 PM. 미국 실리콘밸리 서니베일 본사 장기파견(6개월).</span><span data-l="en"><strong>Yahoo! Korea</strong> — first entry-level International Product Manager. Six months on secondment at the Sunnyvale headquarters in Silicon Valley.</span></div></div>
+            <div class="row"><div class="yr">2007–16</div><div class="tx"><span data-l="ko"><strong>㈜위누 창업 · KAIST MBA</strong> — 아트업페스티벌(2012), 사회적기업 인증(2013). KAIST 사회적기업가 MBA 2년 전액 장학생(2013–2015).</span><span data-l="en"><strong>Weenu founded · KAIST MBA</strong> — ArtUp Festival (2012), social enterprise certification (2013). Two-year full-scholarship Social Enterprise MBA at KAIST (2013–2015).</span></div></div>
+            <div class="row"><div class="yr">2017–18</div><div class="tx"><span data-l="ko"><strong>아트업서울 · 건명원</strong> — 아트업서울 개관, 건명원 3기 수료(인문·과학·예술 원전·융합 수업). MMCA·서울시·외교부·UNGC·미네르바 대학 협업.</span><span data-l="en"><strong>ArtUp Seoul · Geonmyeongwon</strong> — ArtUp Seoul opens; Geonmyeongwon Class 3 (classical texts &amp; interdisciplinary seminars). Work with MMCA, the City of Seoul, the Ministry of Foreign Affairs, UNGC and Minerva University.</span></div></div>
+            <div class="row"><div class="yr">2019–24</div><div class="tx"><span data-l="ko"><strong>상하이 · 선전 · 애틀랜타 · 멤피스</strong> — 중국 4년 · 미국 2년, SJTU 박사과정. 상하이 영국국제학교(BISS) New Parent Team 첫 한국인 멤버. 2022년 말부터 생성형 AI 직접 협업·원격 자동화.</span><span data-l="en"><strong>Shanghai · Shenzhen · Atlanta · Memphis</strong> — four years in China and two in the US; SJTU doctoral coursework. First Korean member of the British International School Shanghai (BISS) New Parent Team. From late 2022, hands-on with generative AI and remote automation.</span></div></div>
+            <div class="row"><div class="yr">2025–27</div><div class="tx"><span data-l="ko"><strong>서울 복귀 · ㈜위누 · ㈜온앤드 대표</strong> — AI 콘텐츠 생성·예술 접근성 개선(서서울미술관·인천아트플랫폼 등).</span><span data-l="en"><strong>Back in Seoul · Weenu · OnAnd</strong> — AI content creation and wider access to art (Seoseoul Museum of Art, Incheon Art Platform and more).</span></div></div>
+          </div>
+        </div>
+      </div>
+
+      <section class="motto" aria-label="Motto">
+        <figure class="motto-fig">
+          <div class="frame">
+            <img src="motto-london.jpg" width="1100" height="1131" alt="런던의 한 미술관에서, ‘HOW CAN ART CHANGE THE WORLD?’라는 문장이 적힌 벽 앞에 선 허미호" loading="lazy">
+          </div>
+          <figcaption class="caption">
+            <span class="cap-t"><span data-l="ko">런던 미술관 · “How can art change the world?”</span><span data-l="en">Museum in London — “How can art change the world?”</span></span>
+            <span class="loc">2019</span>
+          </figcaption>
+        </figure>
+        <div class="motto-tx">
+          <p class="label">MOTTO</p>
+          <blockquote class="motto-q">“How can art change the world?”</blockquote>
+          <p class="motto-d"><span data-l="ko">런던의 한 미술관에서 마주한 질문. 지금도 작업의 출발점에 두는 문장입니다.</span><span data-l="en">A question photographed at a museum in London — still the starting point of my work.</span></p>
+        </div>
+      </section>
+
+      <div class="acts" aria-label="Teaching in three acts">
+        <div class="act">
+          <p class="k"><span data-l="ko">ACT 01 · 거울</span><span data-l="en">ACT 01 · MIRROR</span></p>
+          <p class="v"><span data-l="ko">세계는 우릴 어떻게 보나</span><span data-l="en">How the world sees us</span></p>
+          <p class="d"><span data-l="ko">한·중·일 역사와 현재를 나란히 두고, 해외 시선과 기대를 읽습니다.</span><span data-l="en">Korea, China and Japan — history and present side by side; we read the outside gaze and its expectations.</span></p>
+        </div>
+        <div class="act">
+          <p class="k"><span data-l="ko">ACT 02 · 균열</span><span data-l="en">ACT 02 · RUPTURE</span></p>
+          <p class="v"><span data-l="ko">그 틀을 예술로 흔든다</span><span data-l="en">Shaking the frame with art</span></p>
+          <p class="d"><span data-l="ko">‘K-아트’ 같은 좁은 틀을 위누 아카이브와 토론으로 깨 봅니다.</span><span data-l="en">Breaking narrow frames such as ‘K-art’ through the Weenu archive and debate.</span></p>
+        </div>
+        <div class="act">
+          <p class="k"><span data-l="ko">ACT 03 · 환상</span><span data-l="en">ACT 03 · IMAGINARY</span></p>
+          <p class="v"><span data-l="ko">다음 20년을 상상한다</span><span data-l="en">Imagining the next twenty years</span></p>
+          <p class="d"><span data-l="ko">15분 물건 → 40분 토론 → 45분 만들기. 매주 100분.</span><span data-l="en">15 minutes on an object → 40 minutes of debate → 45 minutes of making. 100 minutes a week.</span></p>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══════════ 01 VENTURES ══════════ -->
+    <article class="panel" id="panel-ventures" role="tabpanel" aria-labelledby="tab-ventures" hidden>
+      <section class="venture" aria-labelledby="v-weenu">
+        <div class="v-head">
+          <h2 class="v-name" id="v-weenu"><span data-l="ko">㈜위누</span><span data-l="en">Weenu</span></h2>
+          <p class="v-en">WEENU · 2007–</p>
+          <p class="v-tag">Socially Engaged Art<br>Social Issue × Art</p>
+        </div>
+        <div class="v-body">
+          <p class="v-desc"><span data-l="ko">위누는 <strong>예술·산업·기술·도시를 연결</strong>하며, 사회적 이슈를 예술로 다루는 플랫폼을 기획·운영해 왔습니다. 2007년 창업 이래 아트업페스티벌 참여 작가를 포함해 <strong>2,200여 명의 예술작가</strong>와 협업했고, 주요 아카이브 프로젝트(헬로! 아티스트·브릴리언트 30·온스테이지·ART BEYOND LIFE)로 <strong>165편 이상의 영상·글</strong>을 남겼습니다.</span><span data-l="en">Weenu connects <strong>art, industry, technology and the city</strong>, planning and running platforms that address social issues through art. Since 2007 it has collaborated with <strong>more than 2,200 artists</strong> (including ArtUp Festival participants) and produced <strong>over 165 films and essays</strong> across its four flagship archive series.</span></p>
+          <ul class="facts">
+            <li><span data-l="ko"><b>2,200+</b> — 협업 아티스트 네트워크 (아트업페스티벌 포함) · <b>165편+</b> 주요 아카이브 영상·글</span><span data-l="en"><b>2,200+</b> — artists collaborated with (incl. ArtUp Festival) · <b>165+</b> flagship archive films &amp; essays</span></li>
+            <li><span data-l="ko">아트업페스티벌(2012~) → 아트업서울(2017~)</span><span data-l="en">ArtUp Festival (2012–) → ArtUp Seoul (2017–)</span></li>
+            <li><span data-l="ko">2012 서울시 혁신형 사회적기업 선정</span><span data-l="en">2012 Seoul Innovative Social Enterprise</span></li>
+            <li><span data-l="ko">2013 고용노동부 사회적기업 인증 (제2013-002호)</span><span data-l="en">2013 Certified social enterprise, Ministry of Employment and Labor (No. 2013-002)</span></li>
+            <li><span data-l="ko">2014 SK 행복나눔재단 임팩트투자</span><span data-l="en">2014 Impact investment from the SK Happiness Foundation</span></li>
+            <li><span data-l="ko">2015 서울시 환경상 수상</span><span data-l="en">2015 Seoul Environmental Award</span></li>
+            <li><span data-l="ko">2017 문재인 대통령 · 2019 필리프 벨기에 국왕 — 헤이그라운드 방문 자리 참석</span><span data-l="en">2017 President Moon Jae-in · 2019 King Philippe of Belgium — attended their visits to HeyGround</span></li>
+          </ul>
+
+          <p class="sublabel">SELECTED WORK</p>
+          <ul class="work">
+            <li><span class="w"><span data-l="ko">헬로! 아티스트<small>WITH 네이버문화재단</small></span><span data-l="en">Hello! Artist<small>with NAVER Foundation</small></span></span><span class="n"><span data-l="ko">작가 글 88편</span><span data-l="en">88 artist essays</span></span><a class="go" href="https://www.weenu.com/helloartist" aria-label="Hello! Artist on weenu.com"><span class="ar">↗</span></a></li>
+            <li><span class="w"><span data-l="ko">브릴리언트 30<small>WITH 현대자동차</small></span><span data-l="en">Brilliant 30<small>with Hyundai Motor</small></span></span><span class="n"><span data-l="ko">작가 영상 33편</span><span data-l="en">33 artist films</span></span><a class="go" href="https://www.weenu.com/brilliant30" aria-label="Brilliant 30 on weenu.com"><span class="ar">↗</span></a></li>
+            <li><span class="w"><span data-l="ko">온스테이지<small>WITH 네이버문화재단</small></span><span data-l="en">Onstage<small>with NAVER Foundation</small></span></span><span class="n"><span data-l="ko">라이브 영상 32편</span><span data-l="en">32 live sessions</span></span><a class="go" href="https://www.weenu.com/onstage" aria-label="Onstage on weenu.com"><span class="ar">↗</span></a></li>
+            <li><span class="w"><span data-l="ko">ART BEYOND LIFE<small>WITH SK사회적가치연구원 · 서울시</small></span><span data-l="en">ART BEYOND LIFE<small>with SK Social Value Institute · City of Seoul</small></span></span><span class="n"><span data-l="ko">작가 영상 12편</span><span data-l="en">12 artist films</span></span><a class="go" href="https://www.weenu.com/artbeyondlife" aria-label="ART BEYOND LIFE on weenu.com"><span class="ar">↗</span></a></li>
+            <li><span class="w"><span data-l="ko">서울시청 하늘광장갤러리 전시<small>WITH 서울특별시 — 도시·사회 이슈 공공미술 · 시민참여 프로그램</small></span><span data-l="en">Seoul City Hall Sky Plaza Gallery<small>with City of Seoul — urban &amp; social-issue public art · citizen programs</small></span></span><span class="n"><span data-l="ko">2016–2022 장기 운영</span><span data-l="en">2016–2022 (7-yr run)</span></span></li>
+            <li><span class="w"><span data-l="ko">IBK 예술로<small>IBK기업은행 · 한국메세나협회 — 안산 국가산업단지 공공미술</small></span><span data-l="en">IBK Yesul-ro<small>IBK Industrial Bank · Korea Mecenat Association — public art, Ansan National Industrial Complex</small></span></span><span class="n"><span data-l="ko">실행·운영 총괄</span><span data-l="en">Head of execution &amp; operations</span></span></li>
+            <li><span class="w"><span data-l="ko">국립현대미술관 교육영상<small>국립현대미술관</small></span><span data-l="en">MMCA education films<small>National Museum of Modern and Contemporary Art</small></span></span><span class="n"><span data-l="ko">콘텐츠 제작</span><span data-l="en">Content production</span></span></li>
+          </ul>
+          <p class="more"><a href="https://www.weenu.com/portfolio"><span data-l="ko">위누 포트폴리오 전체 보기</span><span data-l="en">All selected projects on weenu.com</span><span class="ar">↗</span></a></p>
+
+          <div class="plates two">
+            <figure class="plate">
+              <div class="frame"><img src="sk-presentation.jpg" width="1200" height="908" alt="SK 최태원 회장과 임원들 앞에서 마이크를 들고 발표하는 허미호" loading="lazy"></div>
+              <figcaption class="caption">
+                <span class="cap-t"><span data-l="ko">SK 최태원 회장 앞 프레젠테이션</span><span data-l="en">Presentation before SK Chairman Chey Tae-won</span></span>
+              </figcaption>
+            </figure>
+            <figure class="plate">
+              <div class="frame"><img src="seoul-award.jpg" width="1200" height="798" alt="서울시 환경상 시상식에서 상패와 꽃다발을 들고 선 허미호" loading="lazy"></div>
+              <figcaption class="caption">
+                <span class="cap-t"><span data-l="ko">서울시 환경상 시상식</span><span data-l="en">Seoul Environmental Award ceremony</span></span>
+                <span class="loc">2015</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="venture" aria-labelledby="v-onand">
+        <div class="v-head">
+          <h2 class="v-name" id="v-onand"><span data-l="ko">㈜온앤드</span><span data-l="en">OnAnd</span></h2>
+          <p class="v-en">ONAND · 2026–</p>
+          <p class="v-tag">AI Content Creation<br>Art Accessibility — Business &amp; Movement</p>
+        </div>
+        <div class="v-body">
+          <p class="v-desc"><span data-l="ko">AI로 콘텐츠를 만들고, 더 많은 사람이 예술에 닿게 하는 <strong>비즈니스이자 무브먼트</strong>. 2026년 시작한 온앤드는 미술관과 문화기관 곁에서 AI 활용 전시해설·참여형 경험을 설계합니다.</span><span data-l="en">Making content with AI and bringing more people to art — a <strong>business and a movement</strong>. Founded in 2026, OnAnd designs AI-guided exhibition interpretation and participatory experiences for museums and cultural institutions.</span></p>
+          <ul class="facts">
+            <li><span data-l="ko"><b>서울시립미술관</b> — 서서울미술관 개관전, AI 활용 전시해설 시범사업 (청소년 미디어 도슨트)</span><span data-l="en"><b>Seoul Museum of Art</b> — Seoseoul opening exhibition: AI-assisted exhibition guide pilot (youth media docents)</span></li>
+            <li><span data-l="ko"><b>인천아트플랫폼</b> — 취향발견</span><span data-l="en"><b>Incheon Art Platform</b> — ‘Taste Discovery’</span></li>
+            <li><span data-l="ko"><b>온앤드스튜디오</b> — AI 기반 참여형 경험설계 플랫폼 · 문화·관광·교육 B2G/B2B</span><span data-l="en"><b>OnAnd Studio</b> — an AI-based participatory experience-design platform · culture, tourism and education, B2G/B2B</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="venture" aria-labelledby="v-artup">
+        <div class="v-head">
+          <h2 class="v-name" id="v-artup"><span data-l="ko">아트업서울</span><span data-l="en">ArtUp Seoul</span></h2>
+          <p class="v-en">ARTUP SEOUL · 2017–</p>
+          <p class="v-tag">Artist Co-working Studio<br>Seongsu, Seoul</p>
+        </div>
+        <div class="v-body">
+          <p class="v-desc"><span data-l="ko">위누가 운영하는 성수동 아티스트 코워킹 스튜디오. 2017년 문을 열고 2018년부터 성덕정길의 현 자리에서 <strong>작가들이 매일 작업하는 공간</strong>을 지켜 왔습니다.</span><span data-l="en">An artist co-working studio in Seongsu-dong, operated by Weenu. Opened in 2017; from 2018 at its present home on Seongdeokjeong-gil — a place where <strong>artists work every day</strong>.</span></p>
+          <ul class="facts">
+            <li><span data-l="ko"><b>성수동 · 2018–</b> 현 위치 운영</span><span data-l="en"><b>Seongsu-dong · since 2018</b> at this address</span></li>
+            <li><span data-l="ko"><b>2018 Minerva University 서울학기</b> — Global Art Up Day(2018.10.19) · Seoul Exhibition(2018.11.30–12.02)</span><span data-l="en"><b>2018 Minerva University Seoul semester</b> — Global Art Up Day (19 Oct 2018) · Seoul Exhibition (30 Nov–2 Dec 2018)</span></li>
+            <li><span data-l="ko"><b>2018 ARTUP! 소셜 플레이그라운드</b> — 주한영국문화원 협력, 어린이 SDGs × 예술 프로그램</span><span data-l="en"><b>2018 ARTUP! Social Playground</b> — SDGs × art for children, with the British Council Korea</span></li>
+          </ul>
+          <p class="more"><a href="https://www.artupseoul.com/">artupseoul.com <span class="ar">↗</span></a><a href="https://www.instagram.com/artupseoul/">Instagram <span class="ar">↗</span></a></p>
+
+          <div class="plates two wide-plates">
+            <figure class="plate">
+              <div class="frame"><img src="studio.jpg" width="1200" height="900" alt="아트업서울 성동 스튜디오에서 미네르바 대학 학생들과 작가의 작업 비평이 진행되는 현장" loading="lazy"></div>
+              <figcaption class="caption">
+                <span class="cap-t"><span data-l="ko">아트업서울 성동 × 미네르바 대학 — 스튜디오 비평</span><span data-l="en">ArtUp Seoul Seongdong × Minerva University — studio critique</span></span>
+                <span class="loc"><span data-l="ko">서울 · 2018.10</span><span data-l="en">Seoul · Oct 2018</span></span>
+              </figcaption>
+            </figure>
+            <figure class="plate">
+              <div class="frame"><img src="minerva.jpg" width="1200" height="675" alt="미네르바 대학 학생들과 함께하는 글로벌 아트업 데이 — 아트업서울 성동, 2018년 10월 19일" loading="lazy"></div>
+              <figcaption class="caption">
+                <span class="cap-t"><span data-l="ko">미네르바 대학과 함께하는 글로벌 아트업 데이</span><span data-l="en">Global Art Up Day with Minerva University</span></span>
+                <span class="loc"><span data-l="ko">아트업서울 성동 · 2018.10.19</span><span data-l="en">ArtUp Seoul Seongdong · 19 Oct 2018</span></span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <!-- ══════════ 02 TIMELINE ══════════ -->
+    <article class="panel" id="panel-timeline" role="tabpanel" aria-labelledby="tab-timeline" hidden>
+      <p class="label">SELECTED TIMELINE · 2001–2027</p>
+      <div class="rows">
+        <div class="row"><div class="yr">2001–03</div><div class="tx"><span data-l="ko"><strong>삼성전자 멤버십 · SK텔레콤 인턴십</strong> — 2001.01 호주 지사, 이후 방학마다 여러 사업부 근무. 2003년 SK텔레콤 인턴십에서 동기 3명과 프로젝트팀 → 2007년 ㈜위누 창업.</span><span data-l="en"><strong>Samsung Electronics Membership · SK Telecom internship</strong> — January 2001 at the Australia office, then several divisions in every university break. In 2003, a project team with three fellow SK Telecom interns → Weenu founded in 2007.</span></div></div>
+        <div class="row"><div class="yr">2003–05</div><div class="tx"><span data-l="ko"><strong>야후! 코리아 — 첫 신입 인터내셔널 PM</strong> — 미국 실리콘밸리 서니베일 본사 장기파견(6개월). 개발·디자인·법무와 글로벌 플랫폼 운영.</span><span data-l="en"><strong>Yahoo! Korea — first entry-level International Product Manager</strong> — six-month secondment to the Sunnyvale headquarters in Silicon Valley. Global platform operations with engineering, design and legal teams.</span></div></div>
+        <div class="row"><div class="yr">2007–16</div><div class="tx"><span data-l="ko"><strong>㈜위누 창업</strong> — 아트업페스티벌(2012) · 사회적기업 인증(2013) · KAIST 사회적기업가 MBA 2년 전액 장학생(2013–2015).</span><span data-l="en"><strong>Weenu founded</strong> — ArtUp Festival (2012) · social enterprise certification (2013) · two-year full-scholarship Social Enterprise MBA at KAIST (2013–2015).</span></div></div>
+        <div class="row"><div class="yr">2017–18</div><div class="tx"><span data-l="ko"><strong>아트업서울 개관 · 건명원 3기</strong> — 2017년 문을 열고 2018년부터 성수동 현 자리 운영. 건명원 3기 수료(원전 강독·인문·과학·예술 융합). MMCA·서울시·외교부·UNGC·미네르바 대학 협업.</span><span data-l="en"><strong>ArtUp Seoul opens · Geonmyeongwon Class 3</strong> — opened in 2017, at its Seongsu home since 2018. Completed Geonmyeongwon Class 3 (classical texts &amp; interdisciplinary seminars). Work with MMCA, the City of Seoul, the Ministry of Foreign Affairs, UNGC and Minerva University.</span></div></div>
+        <div class="row"><div class="yr">2019–24</div><div class="tx"><span data-l="ko"><strong>중국 4년 · 미국 2년</strong> — 상하이 2019–20 · 선전 2021–22(SJTU 박사과정) · 조지아 애틀랜타 2023 · 테네시 멤피스 2024. 상하이 영국국제학교(BISS) New Parent Team 첫 한국인 멤버로 신규 학생·가족 대상 행사·서비스 기획·운영. 2022년 말부터 생성형 AI 협업·원격 자동화.</span><span data-l="en"><strong>Four years in China · two in the US</strong> — Shanghai 2019–20 · Shenzhen 2021–22 (SJTU doctoral coursework) · Atlanta, Georgia 2023 · Memphis, Tennessee 2024. First Korean member of the New Parent Team at the British International School Shanghai (BISS), organising events and services for relocating families. From late 2022, hands-on with generative AI and remote automation.</span></div></div>
+        <div class="row"><div class="yr">2025–27</div><div class="tx"><span data-l="ko"><strong>서울 복귀 · ㈜위누 · ㈜온앤드 대표</strong> — 2024년 말 귀국. ㈜위누(소셜 이슈×아트)와 ㈜온앤드(AI×예술 접근성) 대표.</span><span data-l="en"><strong>Back in Seoul · Weenu · OnAnd</strong> — returned at the end of 2024. CEO of Weenu (social issues × art) and OnAnd (AI × access to art).</span></div></div>
+      </div>
+
+      <div class="sec">
+        <p class="label">EDUCATION</p>
+        <div class="rows">
+          <div class="row"><div class="yr">2000–07</div><div class="tx"><span data-l="ko"><strong>이화여자대학교 경영학과</strong> — 학사. 재학 중 야후! 코리아 정직원 근무.</span><span data-l="en"><strong>Ewha Womans University, Business Administration</strong> — BA. Worked full-time at Yahoo! Korea as an undergraduate.</span></div></div>
+          <div class="row"><div class="yr">2013–15</div><div class="tx"><span data-l="ko"><strong>KAIST 경영대학원 사회적기업가 MBA</strong> — 2년 전액 장학금 · 최우수 프로젝트상.</span><span data-l="en"><strong>KAIST, Social Enterprise MBA</strong> — two-year full scholarship · Best Project Award.</span></div></div>
+          <div class="row"><div class="yr">2017</div><div class="tx"><span data-l="ko"><strong>건명원(建明苑) 3기</strong> — 인문·과학·예술 융합 1년 과정 수료. 최진석(서강대 철학과 · 『도덕경』·중국 고전어) · 배철현(서울대 종교학과 · 라틴어·키케로 『국가론』) · 김개천(국민대 공간디자인학과 · 예술과 건축) · 김대식(KAIST 전기및전자공학부 · 뇌와 현실) · 김성도(고려대 언어학과 · 언어와 문명) · 주경철(서울대 서양사학과 · 근대세계사) · 정하웅(KAIST 물리학과 · 복잡계 네트워크·빅데이터) · 서동욱(서강대 철학과 · 서양철학사·예술철학). 일본 하기(요시다 쇼인)·중국(루쉰·마오쩌둥) 답사.</span><span data-l="en"><strong>Geonmyeongwon (建明苑), Class 3</strong> — one-year interdisciplinary programme across the humanities, science and art. Faculty (affiliations at the time): Choi Jin-seok (Sogang Univ., Philosophy — <em>Tao Te Ching</em> &amp; classical Chinese), Bae Cheol-hyeon (Seoul National Univ., Religious Studies — Latin &amp; Cicero), Kim Kae-chun (Kookmin Univ., Spatial Design — Art &amp; Architecture), Kim Dae-shik (KAIST, Electrical Engineering — Brain &amp; Reality), Kim Seong-do (Korea Univ., Linguistics — Language &amp; Civilization), Joo Kyung-chul (Seoul National Univ., Western History — Modern World History), Jeong Ha-woong (KAIST, Physics — Complex Networks &amp; Big Data), and Seo Dong-wook (Sogang Univ., Philosophy — Western &amp; Art Philosophy). Field trips to Hagi, Japan and China.</span></div></div>
+          <div class="row"><div class="yr">2019–24</div><div class="tx"><span data-l="ko"><strong>상해교통대학교(SJTU) 커뮤니케이션 &amp; 뉴미디어</strong> — 박사과정, 코스워크 수료(중퇴).</span><span data-l="en"><strong>Shanghai Jiao Tong University (SJTU), Communication &amp; New Media</strong> — doctoral coursework completed (withdrew).</span></div></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══════════ 03 RESEARCH & TALKS ══════════ -->
+    <article class="panel" id="panel-research" role="tabpanel" aria-labelledby="tab-research" hidden>
+      <p class="label">TALKS &amp; FORUMS</p>
+      <div class="rows">
+        <div class="row"><div class="yr">2018.11</div><div class="tx"><span data-l="ko"><strong>UN Global Compact 제4회 Youth CSR Conference</strong> — ‘비즈니스 리더와의 대화’ 세션 발제, 「Why Be More Creative? Artists platform for Impact : weenu」. 연세대 백주년기념관.</span><span data-l="en"><strong>UN Global Compact, 4th Youth CSR Conference</strong> — speaker in the ‘Dialogue with Business Leaders’ session, “Why Be More Creative? Artists platform for Impact : weenu”. Yonsei University Centennial Hall.</span></div></div>
+        <div class="row"><div class="yr">2018.06–10</div><div class="tx"><span data-l="ko"><strong>서울문화재단 ‘서울을 바꾸는 예술’ 모임 #7 리더</strong> — 「예술을 통한 UN 지속가능발전목표(SDGs) 이슈 맵핑 및 확산하기」 3회 테이블 기획·진행, 결과공유회·하이라이트 포럼 발제. 2019–2021 심사위원.</span><span data-l="en"><strong>Seoul Foundation for Arts and Culture, ‘Art Changing Seoul’ Circle #7 — leader</strong> — designed and led three table sessions on mapping and spreading the UN Sustainable Development Goals through art; speaker at the sharing and highlight forums. Reviewer, 2019–2021.</span></div></div>
+        <div class="row"><div class="yr">2018.09</div><div class="tx"><span data-l="ko"><strong>서울특별시 2018 사회문제해결디자인 국제포럼</strong> — 세션3 ‘사회적 기업과 디자인의 만남’ 발표 · 세션4 랩업 패널.</span><span data-l="en"><strong>City of Seoul, 2018 International Forum on Social Problem-Solving Design</strong> — Session 3, ‘When a social enterprise meets design’; Session 4 wrap-up panel.</span><a class="ext" href="https://seoulsolution.kr/ko/content/7839"><span data-l="ko">서울시 자료</span><span data-l="en">Seoul Solution</span><span class="ar">↗</span></a></div></div>
+        <div class="row"><div class="yr">2019</div><div class="tx"><span data-l="ko"><strong>Shanghai Forum</strong> (푸단대) — 「Sustainable Ecosystem Creation: traditional market(Art) meets new technology(AI/Fin tech)」 발표. 전통 예술 시장에 AI·핀테크를 접목해 지속 가능한 창작자 생태계를 설계한 사례.</span><span data-l="en"><strong>Shanghai Forum (Fudan University)</strong> — presentation, “Sustainable Ecosystem Creation: traditional market (Art) meets new technology (AI/FinTech)”. A case for bringing AI and fintech into traditional art markets to build a sustainable ecosystem for creators.</span></div></div>
+      </div>
+
+      <div class="plates" aria-label="Talk photographs">
+        <figure class="plate wide">
+          <div class="frame"><img src="ungc-2018.jpg" width="1200" height="900" alt="UN Global Compact 제4회 Youth CSR Conference 무대 — 연세대, 2018년 11월" loading="lazy"></div>
+          <figcaption class="caption">
+            <span class="cap-t"><span data-l="ko">UN Global Compact 제4회 Youth CSR Conference — 연세대 백주년기념관</span><span data-l="en">UN Global Compact 4th Youth CSR Conference — Yonsei University</span></span>
+            <span class="loc"><span data-l="ko">서울 · 2018.11.03</span><span data-l="en">Seoul · 3 Nov 2018</span></span>
+          </figcaption>
+        </figure>
+        <div class="plates three">
+          <figure class="plate">
+            <div class="frame"><img src="shanghai-forum-talk.jpg" width="960" height="467" alt="Shanghai Forum 단독 발표 — 푸단대, 2019년 5월" loading="lazy"></div>
+            <figcaption class="caption">
+              <span class="cap-t"><span data-l="ko">Shanghai Forum — 단독 발표</span><span data-l="en">Shanghai Forum — presentation</span></span>
+              <span class="loc"><span data-l="ko">푸단대 · 2019.05</span><span data-l="en">Fudan University · May 2019</span></span>
+            </figcaption>
+          </figure>
+          <figure class="plate">
+            <div class="frame"><img src="shanghai-forum-panel.jpg" width="960" height="467" alt="Shanghai Forum 국제 패널 토의 — 푸단대, 2019년 5월" loading="lazy"></div>
+            <figcaption class="caption">
+              <span class="cap-t"><span data-l="ko">Shanghai Forum — 국제 패널 토의</span><span data-l="en">Shanghai Forum — international panel</span></span>
+              <span class="loc"><span data-l="ko">푸단대 · 2019.05</span><span data-l="en">Fudan University · May 2019</span></span>
+            </figcaption>
+          </figure>
+          <figure class="plate">
+            <div class="frame"><img src="artron-weenu.jpg" width="852" height="640" alt="Artron 雅昌 방문 — Weenu &amp; Tencent ISUX" loading="lazy"></div>
+            <figcaption class="caption">
+              <span class="cap-t"><span data-l="ko">Weenu × Tencent ISUX — 아트론(雅昌) 방문</span><span data-l="en">Weenu × Tencent ISUX — at Artron (雅昌)</span></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="sec">
+        <p class="label">RESEARCH &amp; PUBLICATIONS</p>
+        <div class="rows">
+          <div class="row"><div class="yr">2021.06–10</div><div class="tx"><span data-l="ko"><strong>한국문화예술위원회</strong> — 「온라인 예술활동 비즈니스모델 연구」 연구 총괄. 온라인 예술 콘텐츠로 예술가가 수익을 창출하고 소비자와 상호작용하는 지속 가능한 비즈니스 방법론 연구.</span><span data-l="en"><strong>Arts Council Korea (ARKO)</strong> — lead researcher, “Online Art Activity Business Model Study”. Methodologies for artists to generate revenue, engage audiences and build sustainable businesses through online art content.</span></div></div>
+          <div class="row"><div class="yr">2018</div><div class="tx"><span data-l="ko"><strong>국립현대미술관</strong> — 「미술관교육 온라인 서비스 구축을 위한 기초조사 연구」 연구책임자. FGI 29인 · 이용자 설문 750인 · 130쪽 보고서.</span><span data-l="en"><strong>National Museum of Modern and Contemporary Art (MMCA)</strong> — principal investigator, “Foundational Study for an Online Museum Education Service”. 29 practitioners in focus groups · 750 visitor surveys · 130-page report.</span></div></div>
+          <div class="row"><div class="yr">2019</div><div class="tx"><span data-l="ko"><strong>국립현대미술관</strong> — 「전시를 말하다」 전시연계교육 총 30회 운영 · 309쪽 결과보고서.</span><span data-l="en"><strong>MMCA</strong> — “Talking about Exhibitions”: 30 exhibition-linked education sessions; 309-page final report.</span></div></div>
+          <div class="row"><div class="yr">2016</div><div class="tx"><span data-l="ko"><strong>『A WORK Book Color Vol. 1』</strong> — 발행인. 젊은 아티스트 10인의 인터뷰와 작업실 기록 (위누, ISBN 9791195235841).</span><span data-l="en"><strong>A WORK Book Color Vol. 1</strong> — publisher. Interviews and studio records of ten young artists (Weenu, ISBN 9791195235841).</span></div></div>
+          <div class="row"><div class="yr">2014</div><div class="tx"><span data-l="ko"><strong>한국디자인학회 학술발표대회</strong> — 「환경 예술 창작물(Green Artworks) 경험을 위한 공유 플랫폼 디자인 연구」 (허미호 · 김선관).</span><span data-l="en"><strong>Korean Society of Design Science, conference</strong> — “A Study on Sharing Platform Design for the Experience of Green Artworks” (Miho Heo · Sunkwan Kim).</span></div></div>
+          <div class="row"><div class="yr">2017</div><div class="tx"><span data-l="ko"><strong>한국교육시설학회 『교육시설』 3월호</strong> — 「Stress-Free Design: 스트레스 자가관리를 위한 디자인」.</span><span data-l="en"><strong>Korean Institute of Educational Facilities, Journal of Educational Facilities, March</strong> — “Stress-Free Design: design for self-managed stress care”.</span></div></div>
+          <div class="row"><div class="yr">2018</div><div class="tx"><span data-l="ko"><strong>서울문화재단 연구보고서</strong> — 「예술활동의 다변화와 사회적 실천」 위누 사례 수록(pp.63–65) · 대표 인터뷰 인용.</span><span data-l="en"><strong>Seoul Foundation for Arts and Culture research report</strong> — Weenu as a case in “Diversifying Artistic Practice and Social Engagement” (pp. 63–65) · interview with the founder.</span></div></div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <p class="label">PRESS</p>
+        <div class="rows">
+          <div class="row"><div class="yr">2026.07</div><div class="tx"><span data-l="ko"><strong>내일신문 — 혁신을 일구는 사람들 16 · 허미호 위누 대표</strong> — “예술은 사람을, 인공지능은 경험을 연결합니다”.</span><span data-l="en"><strong>Naeil Sinmun — ‘People Who Make Innovation’ No. 16, Miho Heo of Weenu</strong> — “Art connects people; artificial intelligence connects experiences.”</span><a class="ext" href="https://m.naeil.com/news/read/593709"><span data-l="ko">원문</span><span data-l="en">Read</span><span class="ar">↗</span></a></div></div>
+          <div class="row"><div class="yr">2024.05</div><div class="tx"><span data-l="ko"><strong>연합뉴스 · 울산MBC</strong> — 제201차 울산경제포럼 「산업단지에 예술가치 더하면 새 모델로 발돋움」.</span><span data-l="en"><strong>Yonhap News · Ulsan MBC</strong> — 201st Ulsan Economic Forum: “Add art value to the industrial complex and it becomes a new model.”</span><a class="ext" href="https://www.yna.co.kr/view/AKR20240523106800057"><span data-l="ko">원문</span><span data-l="en">Read</span><span class="ar">↗</span></a></div></div>
+          <div class="row"><div class="yr">2018.05</div><div class="tx"><span data-l="ko"><strong>연합뉴스</strong> — 예술가 코워킹 스튜디오 아트업서울, 시민 대상 ‘오픈데이’ 행사.</span><span data-l="en"><strong>Yonhap News</strong> — ArtUp Seoul, the artist co-working studio, opens its doors to the public for an Open Day.</span><a class="ext" href="https://www.yna.co.kr/view/AKR20180511079400848"><span data-l="ko">원문</span><span data-l="en">Read</span><span class="ar">↗</span></a></div></div>
+          <div class="row"><div class="yr">2018.02</div><div class="tx"><span data-l="ko"><strong>이로운넷</strong> — 임팩트금융과 사회적기업가가 만났다 (GSG 로널드 코헨 의장 대담).</span><span data-l="en"><strong>Eroun.net</strong> — Impact finance meets social entrepreneurs: a conversation with GSG chair Sir Ronald Cohen.</span><a class="ext" href="https://www.eroun.net/news/articleView.html?idxno=2142"><span data-l="ko">원문</span><span data-l="en">Read</span><span class="ar">↗</span></a></div></div>
+          <div class="row"><div class="yr">2018.01</div><div class="tx"><span data-l="ko"><strong>한국경제TV</strong> — 독립 예술인 위한 ‘코워킹스페이스’ 국내 첫 선 (아트업서울-성동).</span><span data-l="en"><strong>WOWTV (Korea Economic TV)</strong> — Korea’s first co-working space for independent artists: ArtUp Seoul–Seongdong.</span><a class="ext" href="https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A201801050363"><span data-l="ko">원문</span><span data-l="en">Read</span><span class="ar">↗</span></a></div></div>
+          <div class="row"><div class="yr">2018.01</div><div class="tx"><span data-l="ko"><strong>뉴스와이어 (English)</strong> — The Art Community ‘ARTUP SEOUL-SEONGDONG’ Presents the First Workshop of Collaboration with Overseas Artists.</span><span data-l="en"><strong>Newswire (English release)</strong> — The Art Community ‘ARTUP SEOUL-SEONGDONG’ Presents the First Workshop of Collaboration with Overseas Artists.</span><a class="ext" href="https://www.newswire.co.kr/newsRead.php?no=862802"><span data-l="ko">원문</span><span data-l="en">Read</span><span class="ar">↗</span></a></div></div>
+          <div class="row"><div class="yr">2017.06</div><div class="tx"><span data-l="ko"><strong>한국경제TV — 올부 이야기⑤</strong> — 문화예술 산업의 잔 다르크…허미호 위누 대표.</span><span data-l="en"><strong>WOWTV — ‘Old Boys’ Story’ No. 5</strong> — The Joan of Arc of the culture and arts industry: Miho Heo of Weenu.</span><a class="ext" href="https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A201706220260"><span data-l="ko">원문</span><span data-l="en">Read</span><span class="ar">↗</span></a></div></div>
+          <div class="row"><div class="yr">2015.11</div><div class="tx"><span data-l="ko"><strong>한겨레</strong> — 청년기업 예술기획에 ‘마케팅 기부’ 청계천 전시 대박 (85만여 명 방문).</span><span data-l="en"><strong>Hankyoreh</strong> — A youth company’s art project with ‘marketing donations’: the Cheonggyecheon exhibition draws 850,000 visitors.</span><a class="ext" href="https://n.news.naver.com/article/028/0002298355"><span data-l="ko">원문</span><span data-l="en">Read</span><span class="ar">↗</span></a></div></div>
+          <div class="row"><div class="yr">2015.10</div><div class="tx"><span data-l="ko"><strong>문화일보</strong> — 폐품을 예술 품으로… 예술품을 대중 품으로… (아트업페스티벌·사회적기업 위누).</span><span data-l="en"><strong>Munhwa Ilbo</strong> — From waste to art, from art to the public: ArtUp Festival and the social enterprise Weenu.</span><a class="ext" href="https://www.munhwa.com/article/10959587"><span data-l="ko">원문</span><span data-l="en">Read</span><span class="ar">↗</span></a></div></div>
+          <div class="row"><div class="yr">2015.10</div><div class="tx"><span data-l="ko"><strong>매일경제</strong> — 사회적기업 위누 허미호 대표 “예술과 사회적 이슈 연결합니다”.</span><span data-l="en"><strong>Maeil Business Newspaper</strong> — Miho Heo of the social enterprise Weenu: “We connect art with social issues.”</span><a class="ext" href="https://www.mk.co.kr/news/society/6994963"><span data-l="ko">원문</span><span data-l="en">Read</span><span class="ar">↗</span></a></div></div>
+          <div class="row"><div class="yr">2014.11</div><div class="tx"><span data-l="ko"><strong>YTN</strong> — “사회적기업이 커야”…SK 사회적기업가 키운다 (TV 인터뷰).</span><span data-l="en"><strong>YTN</strong> — “Social enterprises have to grow”: SK backs social entrepreneurs (TV interview).</span><a class="ext" href="https://www.ytn.co.kr/_ln/0102_201411260503592133"><span data-l="ko">영상</span><span data-l="en">Watch</span><span class="ar">↗</span></a></div></div>
+          <div class="row"><div class="yr">2005–26</div><div class="tx"><span data-l="ko"><strong>언론·방송 보도 63건</strong> — YTN · 매일경제 · 한겨레 · 한국경제TV · 문화일보 등.</span><span data-l="en"><strong>63 press and broadcast records</strong> — YTN · Maeil Business · Hankyoreh · WOWTV · Munhwa Ilbo and others.</span></div></div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <p class="label">VIDEO &amp; BROADCAST</p>
+        <div class="rows">
+          <div class="row"><div class="yr">2026.06</div><div class="tx"><span data-l="ko"><strong>한국문화관광연구원 「5분 칼럼」 제28편</strong> — 예술과 대중을 잇는 사회적 기업의 이야기 (위누 허미호 대표).</span><span data-l="en"><strong>Korea Culture &amp; Tourism Institute, ‘5-minute Column’ No. 28</strong> — The story of a social enterprise connecting art and the public (Miho Heo of Weenu).</span><a class="ext" href="https://k-knowledge.kr/srch/read.jsp?id=295453868"><span data-l="ko">보기</span><span data-l="en">View</span><span class="ar">↗</span></a></div></div>
+          <div class="row"><div class="yr">2018.08</div><div class="tx"><span data-l="ko"><strong>서울혁신파크 「혁신파크 EP07」</strong> — 시민과 예술가를 만나게 하는 혁신가 (영상 인터뷰).</span><span data-l="en"><strong>Seoul Innovation Park, ‘Innovation Park EP07’</strong> — The innovator who brings citizens and artists together (video interview).</span><a class="ext" href="https://brunch.co.kr/@comm/83"><span data-l="ko">보기</span><span data-l="en">View</span><span class="ar">↗</span></a></div></div>
+          <div class="row"><div class="yr">2012.06</div><div class="tx"><span data-l="ko"><strong>KTV 국민방송 「문화소통 4.0」</strong> — 버려진 장난감, 예술로 태어나다 (제1회 아트업페스티벌).</span><span data-l="en"><strong>KTV (Korea TV), ‘Culture Communication 4.0’</strong> — Abandoned toys reborn as art: the first ArtUp Festival.</span><a class="ext" href="https://m.ktv.go.kr/program/again/view?content_id=429770&amp;program_id=PG1110669D"><span data-l="ko">보기</span><span data-l="en">View</span><span class="ar">↗</span></a></div></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══════════ 04 NETWORK ══════════ -->
+    <article class="panel" id="panel-network" role="tabpanel" aria-labelledby="tab-network" hidden>
+      <p class="lead"><span data-l="ko">한국·중국·일본·미국을 오가는 20년의 작업 네트워크.</span><span data-l="en">Twenty years of working networks across Korea, China, Japan and the United States.</span></p>
+      <p class="label">GLOBAL NETWORK</p>
+      <div class="people">
+        <div class="person">
+          <h2 class="p-name">조한혜정<small>MENTOR</small></h2>
+          <div>
+            <p class="p-role"><span data-l="ko">연세대학교 명예교수 · 전 하자센터장</span><span data-l="en">Professor Emerita, Yonsei University · former Director, Haja Center</span></p>
+            <p class="p-desc"><span data-l="ko">2011년 서울시·연세대 하자센터 시절 위누에 사무실을 지원하며 인연을 맺은 멘토.</span><span data-l="en">Mentor since 2011, when the Haja Center (Yonsei University · City of Seoul) provided office space for Weenu.</span></p>
+          </div>
+        </div>
+        <div class="person">
+          <h2 class="p-name"><span data-l="ko">SK그룹 · 최태원 회장 · 행복나눔재단</span><span data-l="en">SK Group · Chairman Chey Tae-won · Happiness Foundation</span><small>PARTNER</small></h2>
+          <div>
+            <p class="p-role"><span data-l="ko">임팩트 투자 · 경영 동반 성장 파트너</span><span data-l="en">Impact investor · growth partner in management</span></p>
+            <p class="p-desc"><span data-l="ko">2014년 SK 행복나눔재단 임팩트 투자. ㈜SK 파견 전문가가 매주 위누에 출근해 재무·회계 구조 정비.</span><span data-l="en">2014 impact investment from the SK Happiness Foundation. An SK secondee worked on-site weekly to structure Weenu’s finance and accounting.</span></p>
+          </div>
+        </div>
+        <div class="person">
+          <h2 class="p-name">오승환</h2>
+          <div>
+            <p class="p-role"><span data-l="ko">네이버 공동창업자 · 네이버문화재단 초대 이사장</span><span data-l="en">Co-founder of NAVER · first Chairman of the NAVER Foundation</span></p>
+            <p class="p-desc"><span data-l="ko">「헬로! 아티스트」 제안·출범 — 네이버문화재단과의 작가 영상·글 아카이브 프로젝트. 현 ㈜위누 사외이사.</span><span data-l="en">Proposed and launched ‘Hello! Artist’ — the artist film and essay archive with the NAVER Foundation. External director of Weenu.</span></p>
+          </div>
+        </div>
+        <div class="person">
+          <h2 class="p-name">김선관<small>SUNKWAN KIM</small></h2>
+          <div>
+            <p class="p-role"><span data-l="ko">현 일본 라인(LINE) 디자인센터장</span><span data-l="en">Head of Design Center, LINE (Japan)</span></p>
+            <p class="p-desc"><span data-l="ko">야후! 코리아 동료. 2019년 SJTU 추천서(당시 Google Cloud Creative Lead). ㈜위누 투자자·보드 멤버, 2014 한국디자인학회 공동 논문.</span><span data-l="en">Colleague at Yahoo! Korea. Wrote a recommendation letter for SJTU in 2019 (then Google Cloud Creative Lead). Investor and board member of Weenu; co-author of a 2014 design research paper.</span></p>
+          </div>
+        </div>
+        <div class="person">
+          <h2 class="p-name">조나단 웡<small>TATHEI (JONATHAN) WONG</small></h2>
+          <div>
+            <p class="p-role"><span data-l="ko">전 텐센트 UX 총괄 · Tencent ISUX 창립자</span><span data-l="en">Former Head of UX, Tencent · founder of Tencent ISUX</span></p>
+            <p class="p-desc"><span data-l="ko">야후! 시절 상사. 2017년 AMI Inc.(Artist Made In) 공동 설립. 현 Custo Made CEO.</span><span data-l="en">Her manager at Yahoo!. Co-founded AMI Inc. (Artist Made In) in 2017. Now CEO of Custo Made.</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <p class="label">PARTNERS &amp; INSTITUTIONS</p>
+        <p class="partners"><span data-l="ko">하자센터 · SK그룹 · SK 행복나눔재단 · 네이버문화재단 · 현대자동차 · SK사회적가치연구원 · SK텔레콤 · IBK기업은행 · 한국메세나협회 · 국립현대미술관 · 한국문화예술위원회 · 서울특별시 · 서울문화재단 · 주한영국문화원 · KOTRA · Minerva University · 유엔글로벌콤팩트 한국협회</span><span data-l="en">Haja Center · SK Group · SK Happiness Foundation · NAVER Foundation · Hyundai Motor · SK Social Value Institute · SK Telecom · IBK Industrial Bank · Korea Mecenat Association · National Museum of Modern and Contemporary Art · Arts Council Korea · City of Seoul · Seoul Foundation for Arts and Culture · British Council Korea · KOTRA · Minerva University · UN Global Compact Network Korea</span></p>
+        <ul class="facts" style="margin-top:16px">
+          <li><span data-l="ko"><b>2,200+</b> artists — 협업 아티스트 네트워크 (아트업페스티벌 포함)</span><span data-l="en"><b>2,200+</b> artists — collaborated with (incl. ArtUp Festival)</span></li>
+          <li><span data-l="ko"><b>165+</b> films &amp; essays — 주요 4개 아카이브 프로젝트(헬로! 아티스트 · 브릴리언트 30 · 온스테이지 · ART BEYOND LIFE) 합산</span><span data-l="en"><b>165+</b> films &amp; essays — across four flagship archive series (Hello! Artist · Brilliant 30 · Onstage · ART BEYOND LIFE)</span></li>
+          <li><span data-l="ko"><b>35+</b> countries — 예술 커뮤니티를 만들며 방문한 국가</span><span data-l="en"><b>35+</b> countries — visited while building art communities</span></li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- ══════════ 05 TEACHING ══════════ -->
+    <article class="panel" id="panel-teaching" role="tabpanel" aria-labelledby="tab-teaching" hidden>
+      <blockquote class="quote"><span data-l="ko">“기술로는 연결을 ‘설계’했지만,<br>예술은 연결을 ‘느끼게’ 했어요.”</span><span data-l="en">“Technology could design a connection,<br>but art made us feel it.”</span><cite><span data-l="ko">제9기 UBC 아카데미 「나를 바꾸는 예술, 세상을 바꾸는 예술」 · 2025.05</span><span data-l="en">UBC Academy, 9th cohort — ‘Art that changes me, art that changes the world’ · May 2025</span></cite></blockquote>
+
+      <div class="acts" aria-label="Teaching in three acts">
+        <div class="act">
+          <p class="k"><span data-l="ko">ACT 01 · 거울</span><span data-l="en">ACT 01 · MIRROR</span></p>
+          <p class="v"><span data-l="ko">세계는 우릴 어떻게 보나</span><span data-l="en">How the world sees us</span></p>
+          <p class="d"><span data-l="ko">한·중·일 역사와 현재를 나란히 두고, 해외 시선과 기대를 읽습니다.</span><span data-l="en">Korea, China and Japan — history and present side by side; we read the outside gaze and its expectations.</span></p>
+        </div>
+        <div class="act">
+          <p class="k"><span data-l="ko">ACT 02 · 균열</span><span data-l="en">ACT 02 · RUPTURE</span></p>
+          <p class="v"><span data-l="ko">그 틀을 예술로 흔든다</span><span data-l="en">Shaking the frame with art</span></p>
+          <p class="d"><span data-l="ko">‘K-아트’ 같은 좁은 틀을 위누 아카이브와 토론으로 깨 봅니다.</span><span data-l="en">Breaking narrow frames such as ‘K-art’ through the Weenu archive and debate.</span></p>
+        </div>
+        <div class="act">
+          <p class="k"><span data-l="ko">ACT 03 · 환상</span><span data-l="en">ACT 03 · IMAGINARY</span></p>
+          <p class="v"><span data-l="ko">다음 20년을 상상한다</span><span data-l="en">Imagining the next twenty years</span></p>
+          <p class="d"><span data-l="ko">15분 물건 → 40분 토론 → 45분 만들기. 매주 100분.</span><span data-l="en">15 minutes on an object → 40 minutes of debate → 45 minutes of making. 100 minutes a week.</span></p>
+        </div>
+      </div>
+
+      <div class="sec">
+        <p class="label">COURSE DESIGN · 2027</p>
+        <div class="rows">
+          <div class="row"><div class="yr">2027-1</div><div class="tx"><span data-l="ko"><strong>「동아시아 현대사회와 예술」</strong> — 한·중·일 3색 연표와 3막 아크(〈거울〉→〈균열〉→〈환상〉). 기말 〈오브젝트 하나로 읽는 2040s 동아시아〉.</span><span data-l="en"><strong>Contemporary Society and Art in East Asia</strong> — a three-colour timeline of Korea, China and Japan, and a three-act arc (Mirror → Rupture → Imaginary). Final project: ‘East Asia in the 2040s, read through one object’.</span></div></div>
+          <div class="row"><div class="yr">2027-2</div><div class="tx"><span data-l="ko"><strong>「사회변동과 예술의 쟁점」</strong> — 모의법정 청문, 생성형 AI와 저작권, 기후위기와 생태예술. 기말 〈2047 미술관〉 전시 기획.</span><span data-l="en"><strong>Social Change and the Stakes of Art</strong> — a mock hearing, generative AI and copyright, climate crisis and ecological art. Final project: curating ‘The Museum of 2047’.</span></div></div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <p class="label">INVITED LECTURES</p>
+        <div class="rows">
+          <div class="row"><div class="yr">2025.05</div><div class="tx"><span data-l="ko"><strong>제9기 UBC 아카데미</strong> — 「나를 바꾸는 예술, 세상을 바꾸는 예술」.</span><span data-l="en"><strong>UBC Academy, 9th cohort</strong> — ‘Art that changes me, art that changes the world’.</span><a class="ext" href="https://www.canva.com/design/DAGmjdJgAkI/75a7vXTJKfzZRbI4q0sJ9A/view"><span data-l="ko">발표자료</span><span data-l="en">Slides</span><span class="ar">↗</span></a></div></div>
+          <div class="row"><div class="yr">2024.05</div><div class="tx"><span data-l="ko"><strong>제201차 울산 경제 포럼</strong> — 「산업단지의 새로운 모델, ART-UP 울산」.</span><span data-l="en"><strong>201st Ulsan Economic Forum</strong> — ‘A new model for the industrial complex: ART-UP Ulsan’.</span><a class="ext" href="https://nland.my.canva.site/0523"><span data-l="ko">발표자료</span><span data-l="en">Slides</span><span class="ar">↗</span></a></div></div>
+          <div class="row"><div class="yr">2025</div><div class="tx"><span data-l="ko"><strong>서울문화재단 창업 교육</strong> — 「예술은 어떤 산업과 만나야 할까?」 · 「나를 바꾸는 예술 / 세상을 바꾸는 예술」.</span><span data-l="en"><strong>Seoul Foundation for Arts and Culture, arts entrepreneurship programme</strong> — ‘What industry should art meet?’ · ‘Art that changes me / art that changes the world’.</span><a class="ext" href="https://www.canva.com/design/DAGpJREaQLI/hLGyEo_ziudxQpwluC41Fw/view"><span data-l="ko">슬라이드 1</span><span data-l="en">Slides 1</span><span class="ar">↗</span></a><a class="ext" href="https://www.canva.com/design/DAGpJT7ZZF0/fYCQZSU_kT08prM7EYcaTA/view"><span data-l="ko">슬라이드 2</span><span data-l="en">Slides 2</span><span class="ar">↗</span></a></div></div>
+          <div class="row"><div class="yr">2014–</div><div class="tx"><span data-l="ko"><strong>아트프레너(Art-preneurs) 교육</strong> — 2014년 국내 최초 개념 소개 이후 프로그램 개발·운영(2018–19 서울시·KOTRA·언더독스 과정 포함). 영국문화원 · KOTRA · 문화비축기지 · 구로문화재단 · 경기콘텐츠코리아랩.</span><span data-l="en"><strong>Art-preneurs programme</strong> — introduced the concept in Korea in 2014 and developed ongoing programmes (including 2018–19 City of Seoul · KOTRA · Underdogs cohorts) with British Council · KOTRA · Culture Tank · Guro Cultural Foundation · Gyeonggi Content Korea Lab.</span><a class="ext" href="https://www.weenu.com/artpreneurs"><span data-l="ko">아트프레너</span><span data-l="en">Art-preneurs</span><span class="ar">↗</span></a></div></div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <p class="label">FRAMEWORKS</p>
+        <div class="kv">
+          <div class="k-row"><div class="k-key">Art Thinking</div><p class="k-val"><span data-l="ko">‘A에서 B로 가는 최적의 방법’이 아니라 <span class="dim">‘B라는 새로운 목적지’를 창조하는 사고.</span></span><span data-l="en">Not ‘the best way from A to B’ but <span class="dim">the creation of a new destination called B.</span></span></p></div>
+          <div class="k-row"><div class="k-key"><span data-l="ko">예술이 이끄는 힘 3축</span><span data-l="en">Three axes of art’s force</span></div><p class="k-val"><span data-l="ko">질문하는 리더 · 다양성과 모순 · 감각 기반의 실험 정신.</span><span data-l="en">A leader who asks · diversity and contradiction · an experimental spirit grounded in the senses.</span></p></div>
+          <div class="k-row"><div class="k-key">WOW · Engagement · Governance</div><p class="k-val"><span data-l="ko">최대 혹은 최초 · 감상을 넘어 참여 · 99% 예술가 + 99% 사람들.</span><span data-l="en">The biggest or the first · participation beyond appreciation · 99% artists + 99% people.</span></p></div>
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <nav class="pager" aria-label="Page navigation">
+    <button class="pg prev" type="button" id="pgPrev" data-go="teaching"><span class="k">← PREV</span><span class="t">Teaching</span></button>
+    <button class="pg next" type="button" id="pgNext" data-go="ventures"><span class="k">NEXT →</span><span class="t">Ventures</span></button>
+  </nav>
+
+  <footer class="foot">
+    <div class="contact">
+      <span class="label">CONTACT</span>
+      <a class="ln-btn" href="https://www.weenu.com/">Weenu <span class="arr">↗</span></a>
+      <a class="ln-btn" href="https://www.artupseoul.com/">ArtUp Seoul <span class="arr">↗</span></a>
+      <a class="ln-btn" href="https://www.instagram.com/artupseoul/">Instagram <span class="arr">↗</span></a>
+      <button class="ln-btn" type="button" id="lnBtn" aria-expanded="false" aria-controls="lnNote">LinkedIn <span class="arr">↗</span></button>
+      <p class="ln-note" id="lnNote" hidden><span data-l="ko">LinkedIn 프로필 링크는 곧 이 자리에 연결됩니다.</span><span data-l="en">The LinkedIn profile link will be added here soon.</span></p>
+    </div>
+    <div class="folio" aria-label="Folio"><span>MIHO HEO · CAREER DOSSIER</span><span class="fno" id="folioNo">00 / 05</span></div>
+  </footer>
+
+</div>
+
+<script>
+(function () {
+  var order = ['overview', 'ventures', 'timeline', 'research', 'network', 'teaching'];
+  var names = {
+    overview: 'Overview', ventures: 'Ventures', timeline: 'Timeline',
+    research: 'Research & Talks', network: 'Network', teaching: 'Teaching'
+  };
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('.panel'));
+  var strip = document.getElementById('tabstrip');
+  var nav = document.getElementById('index');
+  var panelsEl = document.getElementById('panels');
+  var folio = document.getElementById('folioNo');
+  var pPrev = document.getElementById('pgPrev');
+  var pNext = document.getElementById('pgNext');
+  var KEY = 'miho_career_tab';
+  var LKEY = 'miho_lang';
+  var reduce = false;
+  try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+  var current = 'overview';
+
+  /* ── KR | EN switch (sessionStorage) ── */
+  var langBtns = Array.prototype.slice.call(document.querySelectorAll('.lang .lb'));
+  function setLang(lang, save) {
+    lang = lang === 'en' ? 'en' : 'ko';
+    var root = document.documentElement;
+    root.setAttribute('data-lang', lang);
+    root.setAttribute('lang', lang === 'en' ? 'en' : 'ko');
+    langBtns.forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-setlang') === lang ? 'true' : 'false');
+    });
+    if (save) { try { sessionStorage.setItem(LKEY, lang); } catch (e) {} }
+  }
+  langBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var l = b.getAttribute('data-setlang');
+      if (l !== document.documentElement.getAttribute('data-lang')) setLang(l, true);
+    });
+  });
+  var savedLang = null;
+  try { savedLang = sessionStorage.getItem(LKEY); } catch (e) {}
+  setLang(savedLang === 'en' ? 'en' : 'ko', false);
+
+  function clean(h) {
+    h = (h || '').replace(/^#/, '').toLowerCase();
+    if (h === 'talks' || h === 'research-talks' || h === 'research&talks') return 'research';
+    return order.indexOf(h) > -1 ? h : null;
+  }
+
+  function scrollToPanel() {
+    var y = panelsEl.getBoundingClientRect().top + window.pageYOffset - nav.offsetHeight;
+    if (y < 0) y = 0;
+    try { window.scrollTo({ top: y, behavior: reduce ? 'auto' : 'smooth' }); }
+    catch (e) { window.scrollTo(0, y); }
+  }
+
+  function centerTab(tab) {
+    if (!strip || strip.scrollWidth <= strip.clientWidth + 1) return;
+    var sr = strip.getBoundingClientRect();
+    var tr = tab.getBoundingClientRect();
+    var d = (tr.left + tr.width / 2) - (sr.left + sr.width / 2);
+    if (Math.abs(d) > 6) {
+      try { strip.scrollBy({ left: d, behavior: reduce ? 'auto' : 'smooth' }); }
+      catch (e) { strip.scrollLeft += d; }
+    }
+  }
+
+  function show(id, opts) {
+    opts = opts || {};
+    var i = order.indexOf(id);
+    if (i < 0) return;
+    current = id;
+    var activeTab = null;
+    tabs.forEach(function (t) {
+      var on = t.getAttribute('data-page') === id;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      if (on) activeTab = t;
+    });
+    panels.forEach(function (p) {
+      var on = p.id === 'panel-' + id;
+      p.hidden = !on;
+      p.classList.toggle('is-active', on);
+    });
+    folio.textContent = '0' + i + ' / 0' + (order.length - 1);
+    var pi = (i - 1 + order.length) % order.length;
+    var ni = (i + 1) % order.length;
+    pPrev.setAttribute('data-go', order[pi]);
+    pNext.setAttribute('data-go', order[ni]);
+    pPrev.querySelector('.t').textContent = names[order[pi]];
+    pNext.querySelector('.t').textContent = names[order[ni]];
+    try { sessionStorage.setItem(KEY, id); } catch (e) {}
+    try { history.replaceState(null, '', '#' + id); } catch (e) { try { location.hash = id; } catch (e2) {} }
+    if (activeTab) centerTab(activeTab);
+    if (opts.focus && activeTab) { try { activeTab.focus({ preventScroll: true }); } catch (e) {} }
+    if (opts.scroll) scrollToPanel();
+  }
+
+  tabs.forEach(function (t, idx) {
+    t.addEventListener('click', function () {
+      show(t.getAttribute('data-page'), { scroll: true });
+    });
+    t.addEventListener('keydown', function (e) {
+      var k = e.key;
+      var n = -1;
+      if (k === 'ArrowRight' || k === 'ArrowDown') n = (idx + 1) % tabs.length;
+      else if (k === 'ArrowLeft' || k === 'ArrowUp') n = (idx - 1 + tabs.length) % tabs.length;
+      else if (k === 'Home') n = 0;
+      else if (k === 'End') n = tabs.length - 1;
+      if (n > -1) {
+        e.preventDefault();
+        show(tabs[n].getAttribute('data-page'), { focus: true });
+      }
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('.pg[data-go]'), function (b) {
+    b.addEventListener('click', function () {
+      show(b.getAttribute('data-go'), { scroll: true, focus: true });
+    });
+  });
+
+  var ln = document.getElementById('lnBtn');
+  var note = document.getElementById('lnNote');
+  if (ln && note) {
+    ln.addEventListener('click', function () {
+      var open = note.hidden;
+      note.hidden = !open;
+      ln.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+  var fromHash = clean(location.hash);
+  var saved = null;
+  try { saved = sessionStorage.getItem(KEY); } catch (e) {}
+  show(fromHash || clean(saved) || 'overview', { scroll: false });
+
+  window.addEventListener('hashchange', function () {
+    var h = clean(location.hash);
+    if (h && h !== current) show(h, { scroll: true });
+  });
+})();
+</script>
+</body>
+</html>
