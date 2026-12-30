@@ -18,6 +18,7 @@
 | `weenu-logo.png` | 히어로 미니 명함(v4-C) 왼쪽 위의 위누 로고 — 진한 회색 투명 PNG. |
 | `artup-seoul-logo.png` | 히어로 미니 명함(v4-C) 오른쪽 위의 아트업서울 컬러 로고 — 투명 PNG. |
 | `Miho-Heo.vcf` | 명함의 `연락처 저장 (.vcf) ↓` / `Save contact (.vcf) ↓` 링크로 내려받는 연락처 카드(vCard 3.0, UTF-8). |
+| `Miho-Heo-Card.png` | 확정된 v4-C 명함 이미지(1063×591). 명함의 `명함 이미지 ↓` / `Card image ↓` 링크로 내려받습니다. |
 | `README.md` | 이 문서. 사이트 배포에는 쓰이지 않습니다. |
 
 ### 이미지 파일 (16장)
