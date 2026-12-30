@@ -15,6 +15,9 @@
 | `index.html` | 전체 페이지. 모든 문구, 탭, 스크립트, 이미지 참조가 이 파일 안에 있습니다. |
 | `CNAME` | GitHub Pages 커스텀 도메인(`miho.weenu.com`). **절대 삭제·변경하지 마세요.** |
 | `*.jpg` | 아래 표의 사진 16장. `index.html`의 `<img src="...">`와 파일명이 대소문자까지 정확히 일치해야 합니다. |
+| `weenu-logo.png` | 히어로 미니 명함(v4-C) 왼쪽 위의 위누 로고 — 진한 회색 투명 PNG. |
+| `artup-seoul-logo.png` | 히어로 미니 명함(v4-C) 오른쪽 위의 아트업서울 컬러 로고 — 투명 PNG. |
+| `Miho-Heo.vcf` | 명함의 `연락처 저장 (.vcf) ↓` / `Save contact (.vcf) ↓` 링크로 내려받는 연락처 카드(vCard 3.0, UTF-8). |
 | `README.md` | 이 문서. 사이트 배포에는 쓰이지 않습니다. |
 
 ### 이미지 파일 (16장)

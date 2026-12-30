@@ -149,6 +149,125 @@ html[data-lang="en"] [data-l="ko"]{display:none !important;}
   color:var(--ink);
 }
 .name .dot{color:var(--red);}
+/* ── v4-C: mini business card beside the name ─────────────── */
+.hero-head{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  row-gap:clamp(18px,2.8vw,26px);
+  align-items:start;
+  margin:0 0 clamp(20px,2.6vw,32px);
+}
+.hero-head .name{margin:0 0 0 -.025em;}
+@media (min-width:860px){
+  .hero-head{
+    grid-template-columns:minmax(0,1fr) auto;
+    column-gap:clamp(22px,2.4vw,36px);
+  }
+  .hero-head .name{font-size:clamp(48px,9.6vw,120px);}
+}
+.biz-card{
+  width:100%;
+  max-width:372px;
+  min-width:0;
+  padding:15px 17px 12px;
+  background:#FFFFFF;
+  border:1px solid #DEDEDE;
+  color:#4A4E53;
+  font-size:9.4px;
+  line-height:1.55;
+  letter-spacing:0;
+  font-weight:400;
+  container-type:inline-size;
+  -webkit-tap-highlight-color:transparent;
+}
+@media (min-width:860px){
+  .biz-card{width:clamp(320px,30vw,372px);max-width:none;}
+}
+.bc-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:16px;
+}
+.bc-top img{display:block;width:auto;height:auto;}
+.bc-logo-w{height:15.6px;height:4.64cqw;margin-top:6.5px;margin-top:1.93cqw;}
+.bc-logo-a{height:30.5px;height:9.08cqw;}
+.bc-mid{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:12px;
+  margin-top:16px;
+  margin-top:4.76cqw;
+}
+.bc-name{
+  font-size:18px;
+  font-size:5.42cqw;
+  line-height:1.15;
+  font-weight:800;
+  letter-spacing:-.02em;
+  color:#34373B;
+  white-space:nowrap;
+}
+.bc-name-en{
+  margin-left:.3em;
+  font-size:14.5px;
+  font-size:4.32cqw;
+  font-weight:700;
+  letter-spacing:0;
+  color:#5C6066;
+}
+.bc-role{
+  font-size:8.6px;
+  font-size:2.56cqw;
+  font-weight:700;
+  letter-spacing:.085em;
+  color:#6E7278;
+  white-space:nowrap;
+}
+.bc-bot{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  column-gap:9px;
+  column-gap:2.68cqw;
+  align-items:end;
+  margin-top:15px;
+  margin-top:4.46cqw;
+  border-top:1px solid #6C7076;
+  padding-top:8px;
+  padding-top:2.38cqw;
+  font-size:9.4px;
+  font-size:2.83cqw;
+  line-height:1.62;
+  color:#4A4E53;
+}
+.bc-left,.bc-right{min-width:0;}
+.bc-right{text-align:right;}
+.bc-sub{font-size:8.7px;font-size:2.62cqw;color:#858990;}
+.bc-web b{font-weight:700;color:#34373B;}
+.bc-bot a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent;}
+.bc-bot a:hover{color:#34373B;}
+.bc-bot a:active{opacity:.5;}
+.bc-save{
+  margin-top:7px;
+  margin-top:2.08cqw;
+  text-align:right;
+  font-size:8.6px;
+  font-size:2.56cqw;
+  line-height:1.4;
+  letter-spacing:.01em;
+  color:#6E7278;
+}
+.bc-save a{
+  color:inherit;
+  text-decoration:underline;
+  text-underline-offset:3px;
+  text-decoration-thickness:.5px;
+  text-decoration-color:#B4B8BD;
+  -webkit-tap-highlight-color:transparent;
+}
+.bc-save a:hover{color:#34373B;text-decoration-color:#6C7076;}
+.bc-save a:active{opacity:.5;}
 .role-row{
   border-top:1px solid var(--ink);
   padding-top:clamp(13px,1.7vw,21px);
@@ -837,7 +956,34 @@ a{color:inherit;}
   </header>
 
   <section class="hero" aria-label="Introduction">
-    <h1 class="name">Miho Heo<span class="dot">.</span></h1>
+    <div class="hero-head">
+      <h1 class="name">Miho Heo<span class="dot">.</span></h1>
+      <aside class="biz-card" aria-label="Contact card — Weenu Inc. / ArtUp Seoul">
+        <div class="bc-top">
+          <img class="bc-logo-w" src="weenu-logo.png" width="318" height="60" alt="Weenu (위누)">
+          <img class="bc-logo-a" src="artup-seoul-logo.png" width="265" height="151" alt="ArtUp Seoul (아트업서울)">
+        </div>
+        <div class="bc-mid">
+          <div class="bc-name">허미호<span class="bc-name-en">Miho Heo</span></div>
+          <div class="bc-role">CEO / FOUNDER</div>
+        </div>
+        <div class="bc-bot">
+          <div class="bc-left">
+            <span data-l="ko">문화예술 사회적기업 ㈜위누 · EST. 2007<br>서울 성동구 성수동2가 339-84, 2층 (04775)<br><span class="bc-sub">2F, 339-84, Seongsu-dong 2-ga, Seoul</span></span>
+            <span data-l="en">Weenu Inc. · EST. 2007<br>2F, 339-84, Seongsu-dong 2-ga<br><span class="bc-sub">Seongdong-gu, Seoul 04775, Korea</span></span>
+          </div>
+          <div class="bc-right">
+            <div><a href="tel:+821040009510">010 4000 9510</a> · <a href="tel:+8227820514">T. 02 782 0514</a></div>
+            <div><a href="mailto:okmiho@weenu.com">okmiho@weenu.com</a></div>
+            <div class="bc-web"><b>miho.weenu.com</b> · weenu.com</div>
+          </div>
+        </div>
+        <div class="bc-save">
+          <span data-l="ko"><a href="Miho-Heo.vcf" download="Miho-Heo.vcf">연락처 저장 (.vcf) ↓</a></span>
+          <span data-l="en"><a href="Miho-Heo.vcf" download="Miho-Heo.vcf">Save contact (.vcf) ↓</a></span>
+        </div>
+      </aside>
+    </div>
     <div class="role-row">
       <p class="role-left">
         <span data-l="ko">사회참여예술(Socially Engaged Art) 20년.<br>㈜위누 대표(2007~현재) · 아트업서울 운영 · 소셜 이슈×아트·AI.</span>
